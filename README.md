@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 30 November 2026.
+Last updated: 1 December 2026.
 
 ## Surveys and position papers
 
@@ -133,6 +133,18 @@ The core joint-embedding predictive architectures and their training objectives 
 | [JECT: Addressing the Context Shortcut in Joint-Embedding Predictive Learning for Chest CT](https://arxiv.org/abs/2611.31849) | 2611.31849 |  | [lukeingawesome/JECT](https://github.com/lukeingawesome/JECT) |
 | [Interactive Neural Computers](https://arxiv.org/abs/2611.32811) | 2611.32811 |  |  |
 | [Hybrid AI for AI-Native RAN Control: A Functional Perspective](https://arxiv.org/abs/2611.33035) | 2611.33035 |  | [pegahani/Hybrid-AI-RAN-Survey](https://github.com/pegahani/Hybrid-AI-RAN-Survey) |
+| [SE-JEPA: Self-Evolving Latent World Models](https://arxiv.org/abs/2611.39434) | 2611.39434 |  | [Celveen/SE-JEPA](https://github.com/Celveen/SE-JEPA) |
+| [Persistence Floors: What Copying the Last Frame Already Scores in World-Model Evaluation](https://arxiv.org/abs/2611.39709) | 2611.39709 |  |  |
+| [Heart-JEPA:Learning Cross-View Representations for Cardiac MRI with Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2611.40012) | 2611.40012 |  |  |
+| [SupplyChain-JEPA: Pretraining a Predictive World Model for Supply Chain Operations](https://arxiv.org/abs/2611.40608) | 2611.40608 |  |  |
+| [Measuring the Planner in Latent World Model Evaluation](https://arxiv.org/abs/2611.41001) | 2611.41001 |  | [HCPLab-SYSU/RM-CEM](https://github.com/HCPLab-SYSU/RM-CEM) |
+| [Four Logged Interactions for Control of New Shapes: A Frozen Vision-Language Model Meets Latent World Models](https://arxiv.org/abs/2611.41017) | 2611.41017 |  | [HCPLab-SYSU/PREP](https://github.com/HCPLab-SYSU/PREP) |
+| [U-JEPA: A Predictive Framework for Multimodal Alignment and Pretraining](https://arxiv.org/abs/2611.41048) | 2611.41048 |  |  |
+| [ForeSay: Reading World-Model Predictions with Language](https://arxiv.org/abs/2611.41120) | 2611.41120 |  | [HCPLab-SYSU/ForeSay](https://github.com/HCPLab-SYSU/ForeSay) |
+| [EO-JEPA: Learning Long-Horizon Dynamics of Earth Observation](https://arxiv.org/abs/2611.41220) | 2611.41220 |  |  |
+| [Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations](https://arxiv.org/abs/2611.41299) | 2611.41299 |  |  |
+| [Masking by Design: Component-Conditioned Pretraining for User Interfaces](https://arxiv.org/abs/2611.41319) | 2611.41319 |  |  |
+| [Blur2Dynamics: Adapting Video Encoders to Infer Latent-Video Features from a Single Blurred Image](https://arxiv.org/abs/2611.41561) | 2611.41561 |  |  |
 
 ## Robotics and aerial applications
 
@@ -198,6 +210,11 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [Normalizing Flows are Capable World Models](https://arxiv.org/abs/2611.33872) | 2611.33872 |  | peter-lizijia/nfwm (announced, not public yet) |
 | [Ask to Land: Learning a Mask-Conditioned Open-Vocabulary Landing Policy via Differentiable Physics](https://arxiv.org/abs/2611.34020) | 2611.34020 | [IEEE RA-L 2026](https://doi.org/10.1109/lra.2026.3742269) |  |
 | [A Simple Yet Effective Agent for Open-World Aerial Object Search](https://arxiv.org/abs/2611.34115) | 2611.34115 |  |  |
+| [RTWM: Real-Trace World Models for Multi-UAV Edge Computing Networks](https://arxiv.org/abs/2611.39025) | 2611.39025 |  |  |
+| [Neural Differential Flatness with Learned Inverse Mappings for Feasible Trajectory Optimization](https://arxiv.org/abs/2611.39391) | 2611.39391 |  |  |
+| [Encoder-only Efficient UAV Control and Obstacle Avoidance through Environmental Dynamics and Epistemic Surprisal](https://arxiv.org/abs/2611.40010) | 2611.40010 |  |  |
+| [AeroSkill: From Composable Skills to Long-Horizon Aerial Autonomy](https://arxiv.org/abs/2611.40566) | 2611.40566 |  |  |
+| [EZCAM: Data, Benchmark, and Policy for Embodied Photography](https://arxiv.org/abs/2611.40699) | 2611.40699 |  | [SHAILAB-IPEC/EZCAM](https://github.com/SHAILAB-IPEC/EZCAM) |
 
 ## Action-conditioned models and planning
 
@@ -303,6 +320,16 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Long-Horizon Planning with Latent World Models via Graph Anchors](https://arxiv.org/abs/2611.34509) | 2611.34509 |  | [syed-nazmus-sakib/graph-anchors](https://github.com/syed-nazmus-sakib/graph-anchors) |
 | [Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models](https://arxiv.org/abs/2611.34830) | 2611.34830 |  |  |
 | [LaGarNet: Latent World Models for Quasi-Static Pick-and-Place Garment Flattening](https://arxiv.org/abs/2611.37632) | 2611.37632 |  |  |
+| [From Robot Execution Traces to Monitoring Graphs: Combining VLMs and LLMs for Interpretable Skill Monitoring](https://arxiv.org/abs/2611.39018) | 2611.39018 |  | [alex-mitrevski/robot-semantic-envelope-generation](https://github.com/alex-mitrevski/robot-semantic-envelope-generation) |
+| [Fast Plasticity Recalibrates a Frozen World Model](https://arxiv.org/abs/2611.39073) | 2611.39073 |  | [SunwooHong/fast-plasticity](https://github.com/SunwooHong/fast-plasticity) |
+| [Recursive Self-Models for Efficient and Long-Horizon JEPA Planning](https://arxiv.org/abs/2611.39342) | 2611.39342 |  |  |
+| [Online World-Model-Boosted Planning for Multi-Agent Quadruped Soccer](https://arxiv.org/abs/2611.39423) | 2611.39423 |  |  |
+| [Behavior Generation for the Real World: A Tutorial on AICON](https://arxiv.org/abs/2611.39746) | 2611.39746 |  | [tu-rbo/aicon](https://github.com/tu-rbo/aicon) |
+| [Planning as Likelihood Evaluation: A Score-Based Theory of Joint-Embedding World Models](https://arxiv.org/abs/2611.39990) | 2611.39990 |  |  |
+| [Rethinking Planning Recovery in Quantized Latent World Models](https://arxiv.org/abs/2611.40265) | 2611.40265 |  |  |
+| [Slow-Feature Goal Scoring for Planning and Steering Manipulation Policies with World Models](https://arxiv.org/abs/2611.40497) | 2611.40497 |  |  |
+| [LiND-JEPA: Structured Linear-Nonlinear Dynamics for Latent World Models](https://arxiv.org/abs/2611.40543) | 2611.40543 |  | [shenhongxu123/LiND-JEPA](https://github.com/shenhongxu123/LiND-JEPA) |
+| [WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception](https://arxiv.org/abs/2611.41697) | 2611.41697 |  |  |
 
 ## Latent dynamics, physics structure and theory
 
@@ -392,6 +419,11 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [VivaWorld: Long-Horizon Video World Model With Compositional 3D Priors](https://arxiv.org/abs/2611.33591) | 2611.33591 |  |  |
 | [SCO-Hyper-Meta-Double-GroupNN: A Double-Group SU(2) Hyper-/Meta-Graph Neural Network for Cooperative Spin-Crossover Potential Energy Surfaces](https://arxiv.org/abs/2611.34547) | 2611.34547 |  |  |
 | [Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics](https://arxiv.org/abs/2611.37579) | 2611.37579 |  |  |
+| [Direct gradient modelling for efficient port-Hamiltonian neural networks](https://arxiv.org/abs/2611.39631) | 2611.39631 |  | [jsarkilahti/direct_gradient_modelling](https://github.com/jsarkilahti/direct_gradient_modelling) |
+| [Hamilton-Jacobi Networks: Unifying Conserved-Quantity Discovery and Symplectic Trajectory Prediction](https://arxiv.org/abs/2611.40029) | 2611.40029 |  | [thomasGR9/Hamilton_Jacobi_NN](https://github.com/thomasGR9/Hamilton_Jacobi_NN) |
+| [StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Latent Reasoning in Language Models](https://arxiv.org/abs/2611.40377) | 2611.40377 |  |  |
+| [FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos](https://arxiv.org/abs/2611.40406) | 2611.40406 |  |  |
+| [Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data](https://arxiv.org/abs/2611.41696) | 2611.41696 |  | [galilai-group/platonic-reasoning](https://github.com/galilai-group/platonic-reasoning) |
 
 ## 3D, spatial and object-centric models
 
@@ -470,6 +502,14 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation](https://arxiv.org/abs/2611.33993) | 2611.33993 |  |  |
 | [Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics](https://arxiv.org/abs/2611.34644) | 2611.34644 |  |  |
 | [Mundo: Towards Customizable World Models](https://arxiv.org/abs/2611.37932) | 2611.37932 |  |  |
+| [GenLPO: Generation-Informed Local Preference Optimization for Driving World Models](https://arxiv.org/abs/2611.38965) | 2611.38965 |  |  |
+| [ActTrail: Action-Faithful Video World Modeling with Predicted Point Trajectories](https://arxiv.org/abs/2611.40621) | 2611.40621 |  |  |
+| [Supervise Relations, Not Answers: Relational State Identification for Spatial World Models](https://arxiv.org/abs/2611.41228) | 2611.41228 |  |  |
+| [Interpreting Driving World Models with Spatial Block-Sparse Features](https://arxiv.org/abs/2611.41523) | 2611.41523 |  |  |
+| [GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction](https://arxiv.org/abs/2611.41536) | 2611.41536 |  |  |
+| [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) | 2611.41643 |  | [HorizonRobotics/HoloMotion](https://github.com/HorizonRobotics/HoloMotion) |
+| [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | 2611.41729 |  | [chenhongjin811/NavCWM-Code](https://github.com/chenhongjin811/NavCWM-Code) |
+| [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797) | 2611.41797 |  |  |
 
 ## Related non-JEPA world models
 
