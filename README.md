@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 1 December 2026.
+Last updated: 2 December 2026.
 
 ## Surveys and position papers
 
@@ -137,14 +137,23 @@ The core joint-embedding predictive architectures and their training objectives 
 | [Persistence Floors: What Copying the Last Frame Already Scores in World-Model Evaluation](https://arxiv.org/abs/2611.39709) | 2611.39709 |  |  |
 | [Heart-JEPA:Learning Cross-View Representations for Cardiac MRI with Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2611.40012) | 2611.40012 |  |  |
 | [SupplyChain-JEPA: Pretraining a Predictive World Model for Supply Chain Operations](https://arxiv.org/abs/2611.40608) | 2611.40608 |  |  |
+| [FlowOpt Policy: Learning to Optimize Actions with Flows](https://arxiv.org/abs/2611.40804) | 2611.40804 |  |  |
+| [EchoWM: Learning Application Feedback for Rate-Preserving Carrier Sleep Control](https://arxiv.org/abs/2611.40939) | 2611.40939 |  |  |
 | [Measuring the Planner in Latent World Model Evaluation](https://arxiv.org/abs/2611.41001) | 2611.41001 |  | [HCPLab-SYSU/RM-CEM](https://github.com/HCPLab-SYSU/RM-CEM) |
 | [Four Logged Interactions for Control of New Shapes: A Frozen Vision-Language Model Meets Latent World Models](https://arxiv.org/abs/2611.41017) | 2611.41017 |  | [HCPLab-SYSU/PREP](https://github.com/HCPLab-SYSU/PREP) |
 | [U-JEPA: A Predictive Framework for Multimodal Alignment and Pretraining](https://arxiv.org/abs/2611.41048) | 2611.41048 |  |  |
 | [ForeSay: Reading World-Model Predictions with Language](https://arxiv.org/abs/2611.41120) | 2611.41120 |  | [HCPLab-SYSU/ForeSay](https://github.com/HCPLab-SYSU/ForeSay) |
 | [EO-JEPA: Learning Long-Horizon Dynamics of Earth Observation](https://arxiv.org/abs/2611.41220) | 2611.41220 |  |  |
+| [Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds](https://arxiv.org/abs/2611.41277) | 2611.41277 |  | [Aawangas/ref-renderer](https://github.com/Aawangas/ref-renderer) |
 | [Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations](https://arxiv.org/abs/2611.41299) | 2611.41299 |  |  |
 | [Masking by Design: Component-Conditioned Pretraining for User Interfaces](https://arxiv.org/abs/2611.41319) | 2611.41319 |  |  |
 | [Blur2Dynamics: Adapting Video Encoders to Infer Latent-Video Features from a Single Blurred Image](https://arxiv.org/abs/2611.41561) | 2611.41561 |  |  |
+| [Large Language and Vision-Language Models as World Models: A Survey](https://arxiv.org/abs/2612.00190) | 2612.00190 | [Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026 2026](https://doi.org/10.18653/2026.findings-aacl.80) |  |
+| [WM-TRUST: Beyond Perceptual Fidelity, Auditing World Model Trustworthiness and Causal Consistency](https://arxiv.org/abs/2612.00270) | 2612.00270 |  | [yagmurtrkmn/WM-Trust](https://github.com/yagmurtrkmn/WM-Trust) |
+| [EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning](https://arxiv.org/abs/2612.00716) | 2612.00716 |  | [EmiyaNing/EvoGauss](https://github.com/EmiyaNing/EvoGauss) |
+| [Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models](https://arxiv.org/abs/2612.01206) | 2612.01206 |  |  |
+| [CardiacJEPA: Structure-Aware Joint Embedding Prediction for Cardiac Representation Learning](https://arxiv.org/abs/2612.01209) | 2612.01209 |  |  |
+| [Model Predictive Control with Spatial Semantic Pointers](https://arxiv.org/abs/2612.02137) | 2612.02137 |  |  |
 
 ## Robotics and aerial applications
 
@@ -215,6 +224,8 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [Encoder-only Efficient UAV Control and Obstacle Avoidance through Environmental Dynamics and Epistemic Surprisal](https://arxiv.org/abs/2611.40010) | 2611.40010 |  |  |
 | [AeroSkill: From Composable Skills to Long-Horizon Aerial Autonomy](https://arxiv.org/abs/2611.40566) | 2611.40566 |  |  |
 | [EZCAM: Data, Benchmark, and Policy for Embodied Photography](https://arxiv.org/abs/2611.40699) | 2611.40699 |  | [SHAILAB-IPEC/EZCAM](https://github.com/SHAILAB-IPEC/EZCAM) |
+| [FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation](https://arxiv.org/abs/2612.01211) | 2612.01211 |  |  |
+| [AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling](https://arxiv.org/abs/2612.01672) | 2612.01672 |  |  |
 
 ## Action-conditioned models and planning
 
@@ -330,6 +341,18 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Slow-Feature Goal Scoring for Planning and Steering Manipulation Policies with World Models](https://arxiv.org/abs/2611.40497) | 2611.40497 |  |  |
 | [LiND-JEPA: Structured Linear-Nonlinear Dynamics for Latent World Models](https://arxiv.org/abs/2611.40543) | 2611.40543 |  | [shenhongxu123/LiND-JEPA](https://github.com/shenhongxu123/LiND-JEPA) |
 | [WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception](https://arxiv.org/abs/2611.41697) | 2611.41697 |  |  |
+| [A Vision for Hierarchical World Models for City-Scale Intelligence](https://arxiv.org/abs/2612.00420) | 2612.00420 |  |  |
+| [Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence](https://arxiv.org/abs/2612.00432) | 2612.00432 |  |  |
+| [Linearize the World: A Linear-Quadratic Control Framework for World Models](https://arxiv.org/abs/2612.00552) | 2612.00552 |  |  |
+| [Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation](https://arxiv.org/abs/2612.00636) | 2612.00636 |  |  |
+| [Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning](https://arxiv.org/abs/2612.00695) | 2612.00695 |  |  |
+| [ReKAP: Residual Koopman Adaptation of Pretrained World Models](https://arxiv.org/abs/2612.00711) | 2612.00711 |  |  |
+| [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://arxiv.org/abs/2612.00978) | 2612.00978 |  |  |
+| [ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts](https://arxiv.org/abs/2612.01237) | 2612.01237 |  |  |
+| [Imagine, Don't Narrate: The Generative Bottleneck in World Models of Interaction Dynamics](https://arxiv.org/abs/2612.01242) | 2612.01242 |  | [flybits/social-jepa](https://github.com/flybits/social-jepa) |
+| [DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation](https://arxiv.org/abs/2612.01411) | 2612.01411 |  |  |
+| [World Models on Segmentation Features enable Mask-Guided Planning](https://arxiv.org/abs/2612.01651) | 2612.01651 |  |  |
+| [Beyond Single Goal Images: Learning Goal Metrics for LeWorldModel Planning](https://arxiv.org/abs/2612.01869) | 2612.01869 |  |  |
 
 ## Latent dynamics, physics structure and theory
 
@@ -510,6 +533,7 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) | 2611.41643 |  | [HorizonRobotics/HoloMotion](https://github.com/HorizonRobotics/HoloMotion) |
 | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | 2611.41729 |  | [chenhongjin811/NavCWM-Code](https://github.com/chenhongjin811/NavCWM-Code) |
 | [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797) | 2611.41797 |  |  |
+| [Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation](https://arxiv.org/abs/2612.01845) | 2612.01845 |  |  |
 
 ## Related non-JEPA world models
 
