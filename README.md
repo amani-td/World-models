@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 2 December 2026.
+Last updated: 3 December 2026.
 
 ## Surveys and position papers
 
@@ -154,6 +154,7 @@ The core joint-embedding predictive architectures and their training objectives 
 | [Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models](https://arxiv.org/abs/2612.01206) | 2612.01206 |  |  |
 | [CardiacJEPA: Structure-Aware Joint Embedding Prediction for Cardiac Representation Learning](https://arxiv.org/abs/2612.01209) | 2612.01209 |  |  |
 | [Model Predictive Control with Spatial Semantic Pointers](https://arxiv.org/abs/2612.02137) | 2612.02137 |  |  |
+| [PILOT: Privileged-Information Learning Over Textual Simulation for Video Moment Retrieval](https://arxiv.org/abs/2612.03618) | 2612.03618 |  |  |
 
 ## Robotics and aerial applications
 
@@ -226,6 +227,13 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [EZCAM: Data, Benchmark, and Policy for Embodied Photography](https://arxiv.org/abs/2611.40699) | 2611.40699 |  | [SHAILAB-IPEC/EZCAM](https://github.com/SHAILAB-IPEC/EZCAM) |
 | [FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation](https://arxiv.org/abs/2612.01211) | 2612.01211 |  |  |
 | [AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling](https://arxiv.org/abs/2612.01672) | 2612.01672 |  |  |
+| [WAVE-Nav: Weather-Aware Visual Forecasting for UAV Object Navigation](https://arxiv.org/abs/2612.03100) | 2612.03100 |  |  |
+| [Mid-JEPA: Learning Representations and Control through Multiscale Goal Decomposition](https://arxiv.org/abs/2612.03235) | 2612.03235 |  |  |
+| [T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics](https://arxiv.org/abs/2612.03242) | 2612.03242 |  |  |
+| [AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight](https://arxiv.org/abs/2612.03337) | 2612.03337 |  |  |
+| [CasCE: Modeling Event-Controlled Community Evolution for Information Popularity Prediction](https://arxiv.org/abs/2612.03879) | 2612.03879 |  |  |
+| [SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.04110) | 2612.04110 |  |  |
+| [JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback](https://arxiv.org/abs/2612.04116) | 2612.04116 |  |  |
 
 ## Action-conditioned models and planning
 
@@ -353,6 +361,10 @@ Models that predict the effect of actions and are used for planning or policy le
 | [DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation](https://arxiv.org/abs/2612.01411) | 2612.01411 |  |  |
 | [World Models on Segmentation Features enable Mask-Guided Planning](https://arxiv.org/abs/2612.01651) | 2612.01651 |  |  |
 | [Beyond Single Goal Images: Learning Goal Metrics for LeWorldModel Planning](https://arxiv.org/abs/2612.01869) | 2612.01869 |  |  |
+| [Data-driven nonlinear model predictive control of a cylinder wake via manifold learning and sparse identification](https://arxiv.org/abs/2612.02953) | 2612.02953 |  |  |
+| [To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment](https://arxiv.org/abs/2612.03011) | 2612.03011 |  |  |
+| [Learning over Imagined Observations for N-Agent Ad Hoc Teamwork](https://arxiv.org/abs/2612.03884) | 2612.03884 |  |  |
+| [Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models](https://arxiv.org/abs/2612.04158) | 2612.04158 |  |  |
 
 ## Latent dynamics, physics structure and theory
 
@@ -447,6 +459,11 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Latent Reasoning in Language Models](https://arxiv.org/abs/2611.40377) | 2611.40377 |  |  |
 | [FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos](https://arxiv.org/abs/2611.40406) | 2611.40406 |  |  |
 | [Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data](https://arxiv.org/abs/2611.41696) | 2611.41696 |  | [galilai-group/platonic-reasoning](https://github.com/galilai-group/platonic-reasoning) |
+| [From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making](https://arxiv.org/abs/2612.03548) | 2612.03548 |  |  |
+| [Spectral Bias in Linear Port-Hamiltonian System Identification](https://arxiv.org/abs/2612.03655) | 2612.03655 |  |  |
+| [Neural Energy Pumping-Damping: Underactuated Orbital Stabilisation With Approximate Matching](https://arxiv.org/abs/2612.03669) | 2612.03669 |  | ombrook/Neural-Energy-Pumping-Damping (announced, not public yet) |
+| [C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer](https://arxiv.org/abs/2612.03677) | 2612.03677 |  |  |
+| [Behavioral Hijacking of World Models](https://arxiv.org/abs/2612.04135) | 2612.04135 |  |  |
 
 ## 3D, spatial and object-centric models
 
@@ -533,7 +550,12 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) | 2611.41643 |  | [HorizonRobotics/HoloMotion](https://github.com/HorizonRobotics/HoloMotion) |
 | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | 2611.41729 |  | [chenhongjin811/NavCWM-Code](https://github.com/chenhongjin811/NavCWM-Code) |
 | [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797) | 2611.41797 |  |  |
+| [World Turing Machine: Learning Read-Write Memory for 3D Worlds](https://arxiv.org/abs/2612.00140) | 2612.00140 |  |  |
 | [Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation](https://arxiv.org/abs/2612.01845) | 2612.01845 |  |  |
+| [CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models](https://arxiv.org/abs/2612.02452) | 2612.02452 |  |  |
+| [Wander-VAG: Unified Video-Action-Geometry World Modeling for Causal Panoramic Exploration](https://arxiv.org/abs/2612.03099) | 2612.03099 |  |  |
+| [PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos](https://arxiv.org/abs/2612.04049) | 2612.04049 |  |  |
+| [Fast and Adaptive Visual Memory for Video and World Models](https://arxiv.org/abs/2612.04174) | 2612.04174 |  |  |
 
 ## Related non-JEPA world models
 
