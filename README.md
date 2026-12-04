@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 3 December 2026.
+Last updated: 4 December 2026.
 
 ## Surveys and position papers
 
@@ -155,6 +155,14 @@ The core joint-embedding predictive architectures and their training objectives 
 | [CardiacJEPA: Structure-Aware Joint Embedding Prediction for Cardiac Representation Learning](https://arxiv.org/abs/2612.01209) | 2612.01209 |  |  |
 | [Model Predictive Control with Spatial Semantic Pointers](https://arxiv.org/abs/2612.02137) | 2612.02137 |  |  |
 | [PILOT: Privileged-Information Learning Over Textual Simulation for Video Moment Retrieval](https://arxiv.org/abs/2612.03618) | 2612.03618 |  |  |
+| [The Inactivity Shortcut: Improving Physics Rewards and Metrics in Inference-Time Scaling for Video Generation](https://arxiv.org/abs/2612.04640) | 2612.04640 |  |  |
+| [HiDi: Long-Horizon World Model Pretraining in High-Dimensional Semantic Space](https://arxiv.org/abs/2612.04834) | 2612.04834 |  | TODO/hidi (announced, not public yet) |
+| [PhotonJEPA: Self-Supervised Learning in Low Light with Single-Photon Cameras](https://arxiv.org/abs/2612.04983) | 2612.04983 |  |  |
+| [Localizing Temporal Errors in AI-Generated Videos via JEPA Predictive Inconsistency](https://arxiv.org/abs/2612.05238) | 2612.05238 |  |  |
+| [HieraJEPA: Hierarchical Joint-Embedding Predictive Architecture for Domain-Adaptive Object Detection](https://arxiv.org/abs/2612.05262) | 2612.05262 |  |  |
+| [Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology](https://arxiv.org/abs/2612.05651) | 2612.05651 |  | [lischilpp/seq-jepa-dense](https://github.com/lischilpp/seq-jepa-dense) |
+| [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223) | 2612.06223 |  |  |
+| [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](https://arxiv.org/abs/2612.06312) | 2612.06312 |  | [PLAN-Lab/WDDQ](https://github.com/PLAN-Lab/WDDQ) |
 
 ## Robotics and aerial applications
 
@@ -234,6 +242,9 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [CasCE: Modeling Event-Controlled Community Evolution for Information Popularity Prediction](https://arxiv.org/abs/2612.03879) | 2612.03879 |  |  |
 | [SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.04110) | 2612.04110 |  |  |
 | [JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback](https://arxiv.org/abs/2612.04116) | 2612.04116 |  |  |
+| [GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction](https://arxiv.org/abs/2612.05724) | 2612.05724 |  | [danielemolino/GeXCo](https://github.com/danielemolino/GeXCo) |
+| [Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation](https://arxiv.org/abs/2612.05977) | 2612.05977 |  |  |
+| [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159) | 2612.06159 |  |  |
 
 ## Action-conditioned models and planning
 
@@ -365,6 +376,8 @@ Models that predict the effect of actions and are used for planning or policy le
 | [To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment](https://arxiv.org/abs/2612.03011) | 2612.03011 |  |  |
 | [Learning over Imagined Observations for N-Agent Ad Hoc Teamwork](https://arxiv.org/abs/2612.03884) | 2612.03884 |  |  |
 | [Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models](https://arxiv.org/abs/2612.04158) | 2612.04158 |  |  |
+| [Exploration through Splicing](https://arxiv.org/abs/2612.06076) | 2612.06076 |  |  |
+| [Decodable, Not Transferable: Latent Actions Across Worlds](https://arxiv.org/abs/2612.06101) | 2612.06101 |  |  |
 
 ## Latent dynamics, physics structure and theory
 
@@ -464,6 +477,10 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [Neural Energy Pumping-Damping: Underactuated Orbital Stabilisation With Approximate Matching](https://arxiv.org/abs/2612.03669) | 2612.03669 |  | ombrook/Neural-Energy-Pumping-Damping (announced, not public yet) |
 | [C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer](https://arxiv.org/abs/2612.03677) | 2612.03677 |  |  |
 | [Behavioral Hijacking of World Models](https://arxiv.org/abs/2612.04135) | 2612.04135 |  |  |
+| [Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit](https://arxiv.org/abs/2612.04593) | 2612.04593 |  |  |
+| [Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules](https://arxiv.org/abs/2612.04886) | 2612.04886 |  |  |
+| [WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model](https://arxiv.org/abs/2612.04901) | 2612.04901 |  |  |
+| [ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://arxiv.org/abs/2612.05986) | 2612.05986 |  |  |
 
 ## 3D, spatial and object-centric models
 
@@ -556,6 +573,12 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [Wander-VAG: Unified Video-Action-Geometry World Modeling for Causal Panoramic Exploration](https://arxiv.org/abs/2612.03099) | 2612.03099 |  |  |
 | [PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos](https://arxiv.org/abs/2612.04049) | 2612.04049 |  |  |
 | [Fast and Adaptive Visual Memory for Video and World Models](https://arxiv.org/abs/2612.04174) | 2612.04174 |  |  |
+| [WorldPrism: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification](https://arxiv.org/abs/2612.04777) | 2612.04777 |  |  |
+| [UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains](https://arxiv.org/abs/2612.04822) | 2612.04822 |  |  |
+| [A Generalist World Model of Human Anatomy from Sparse Medical Observations](https://arxiv.org/abs/2612.04833) | 2612.04833 |  |  |
+| [GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance](https://arxiv.org/abs/2612.04926) | 2612.04926 |  |  |
+| [Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching](https://arxiv.org/abs/2612.05187) | 2612.05187 |  | [cuijianxun/MinSu-WAM](https://github.com/cuijianxun/MinSu-WAM) |
+| [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396) | 2612.05396 |  | [meituan-longcat/WBench](https://github.com/meituan-longcat/WBench) |
 
 ## Related non-JEPA world models
 
