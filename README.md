@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 4 December 2026.
+Last updated: 7 December 2026.
 
 ## Surveys and position papers
 
@@ -101,7 +101,7 @@ The core joint-embedding predictive architectures and their training objectives 
 | [Context-Predictive Low-Rank Adaptation for Face Presentation Attack Detection](https://arxiv.org/abs/2611.16534) | 2611.16534 |  | [aminuyusufmr/cp_jepa](https://github.com/aminuyusufmr/cp_jepa) |
 | [ActWorld-JEPA: Action-Conditioned JEPA World Models Meet Latent Planning for End-to-End Autonomous Driving](https://arxiv.org/abs/2611.16579) | 2611.16579 |  | [adept-thu/ActWorld-JEPA](https://github.com/adept-thu/ActWorld-JEPA) |
 | [Your Vision Foundation Model Is Secretly an EEG Foundation Model](https://arxiv.org/abs/2611.17031) | 2611.17031 |  |  |
-| [HiVE-VQA: Hierarchical Interaction via Volumetric Embedding for Video Quality Assessment](https://arxiv.org/abs/2611.17146) | 2611.17146 |  | RobHam99/HiVE-VQA (announced, not public yet) |
+| [HiVE-VQA: Hierarchical Interaction via Volumetric Embedding for Video Quality Assessment](https://arxiv.org/abs/2611.17146) | 2611.17146 |  | [RobHam99/HiVE-VQA](https://github.com/RobHam99/HiVE-VQA) |
 | [Successive Convexification in Learned World Models for Safe Offline Planning](https://arxiv.org/abs/2611.19466) | 2611.19466 |  | [youngers2006/scwm](https://github.com/youngers2006/scwm) |
 | [Func-JEPA: Learning a Sobolev Space of Functions as Latent Vectors](https://arxiv.org/abs/2611.19542) | 2611.19542 |  |  |
 | [JEPA4R: Embodied JEPA World Models with 4D Point Planning](https://arxiv.org/abs/2611.19771) | 2611.19771 |  | [AIGeeksGroup/JEPA4R](https://github.com/AIGeeksGroup/JEPA4R) |
@@ -115,7 +115,7 @@ The core joint-embedding predictive architectures and their training objectives 
 | [Evolve in Panorama, Render in View: Panoramic World State Evolution for Video World Models](https://arxiv.org/abs/2611.22733) | 2611.22733 |  |  |
 | [DOCK: Dual-Stream-Inspired Self-Supervised Object-Centric Representations Grounded in Robot Kinematics](https://arxiv.org/abs/2611.23578) | 2611.23578 |  |  |
 | [Embodied Graph: A Relational World Model for Long-Horizon Tasks](https://arxiv.org/abs/2611.24115) | 2611.24115 |  |  |
-| [Counterfactual World Models: JEPAs That Reason About "What If"](https://arxiv.org/abs/2611.24778) | 2611.24778 |  | [galilai-group/counterfactual-WM](https://github.com/galilai-group/counterfactual-WM)<br>[saikumaresh/counterfactual-world-model-lab](https://github.com/saikumaresh/counterfactual-world-model-lab) (unofficial) |
+| [Counterfactual World Models: JEPAs That Reason About "What If"](https://arxiv.org/abs/2611.24778) | 2611.24778 |  | [galilai-group/counterfactual-WM](https://github.com/galilai-group/counterfactual-WM)<br>[saikumaresh/counterfactual-world-model-lab](https://github.com/saikumaresh/counterfactual-world-model-lab) (unofficial)<br>[ozayyyy/ai-agent-security-evaluation-framework](https://github.com/ozayyyy/ai-agent-security-evaluation-framework) (unofficial) |
 | [MV-JEPA: Post-Training Video Encoders for Cross-View Understanding](https://arxiv.org/abs/2611.25172) | 2611.25172 |  |  |
 | [Search or Scoring? Diagnosing Why Visual World-Model Planners Fail](https://arxiv.org/abs/2611.25347) | 2611.25347 |  |  |
 | [Stuck in Place: Stall Diagnosis and Remedies for JEPA Planners](https://arxiv.org/abs/2611.25415) | 2611.25415 |  | [jhlee0619/unstick](https://github.com/jhlee0619/unstick) |
@@ -126,7 +126,7 @@ The core joint-embedding predictive architectures and their training objectives 
 | [From States to Dynamics: Detecting Rule Violations in OthelloGPT](https://arxiv.org/abs/2611.29715) | 2611.29715 |  | [dcowdcao/states-to-dynamics](https://github.com/dcowdcao/states-to-dynamics) |
 | [World Models and the Law](https://arxiv.org/abs/2611.29899) | 2611.29899 |  |  |
 | [JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation](https://arxiv.org/abs/2611.30516) | 2611.30516 |  |  |
-| [Assembly-JEPA: Using World Models for Fine-Grained Industrial Image Verification](https://arxiv.org/abs/2611.30530) | 2611.30530 |  |  |
+| [Assembly-JEPA: Using World Models for Fine-Grained Industrial Image Verification](https://arxiv.org/abs/2611.30530) | 2611.30530 |  | [Michael-Hollmer/Assembly-JEPA](https://github.com/Michael-Hollmer/Assembly-JEPA) |
 | [World Models as Native Latent Action Models](https://arxiv.org/abs/2611.30898) | 2611.30898 |  |  |
 | [LeCellModel: Interpretable Density Estimation over the Gene Expression Manifold](https://arxiv.org/abs/2611.30955) | 2611.30955 |  | [gilk717/lecellmodel_paper](https://github.com/gilk717/lecellmodel_paper) |
 | [Gaze World Model](https://arxiv.org/abs/2611.31836) | 2611.31836 |  |  |
@@ -225,9 +225,9 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation](https://arxiv.org/abs/2611.32654) | 2611.32654 |  |  |
 | [Learning World Models through Contrastive Identification of Actions](https://arxiv.org/abs/2611.32776) | 2611.32776 |  |  |
 | [Model Predictive Control of a Multirotor UAV with a Cable-Suspended Payload: A Comparison of Shifted and Transformer-Based Warm Starts](https://arxiv.org/abs/2611.33514) | 2611.33514 |  |  |
-| [Normalizing Flows are Capable World Models](https://arxiv.org/abs/2611.33872) | 2611.33872 |  | peter-lizijia/nfwm (announced, not public yet) |
+| [Normalizing Flows are Capable World Models](https://arxiv.org/abs/2611.33872) | 2611.33872 |  | [GMLR-Penn/nfwm](https://github.com/GMLR-Penn/nfwm) |
 | [Ask to Land: Learning a Mask-Conditioned Open-Vocabulary Landing Policy via Differentiable Physics](https://arxiv.org/abs/2611.34020) | 2611.34020 | [IEEE RA-L 2026](https://doi.org/10.1109/lra.2026.3742269) |  |
-| [A Simple Yet Effective Agent for Open-World Aerial Object Search](https://arxiv.org/abs/2611.34115) | 2611.34115 |  |  |
+| [A Simple Yet Effective Agent for Open-World Aerial Object Search](https://arxiv.org/abs/2611.34115) | 2611.34115 |  | [beilu-zhuma/SimpleUAV](https://github.com/beilu-zhuma/SimpleUAV) |
 | [RTWM: Real-Trace World Models for Multi-UAV Edge Computing Networks](https://arxiv.org/abs/2611.39025) | 2611.39025 |  |  |
 | [Neural Differential Flatness with Learned Inverse Mappings for Feasible Trajectory Optimization](https://arxiv.org/abs/2611.39391) | 2611.39391 |  |  |
 | [Encoder-only Efficient UAV Control and Obstacle Avoidance through Environmental Dynamics and Epistemic Surprisal](https://arxiv.org/abs/2611.40010) | 2611.40010 |  |  |
@@ -245,6 +245,8 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction](https://arxiv.org/abs/2612.05724) | 2612.05724 |  | [danielemolino/GeXCo](https://github.com/danielemolino/GeXCo) |
 | [Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation](https://arxiv.org/abs/2612.05977) | 2612.05977 |  |  |
 | [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159) | 2612.06159 |  |  |
+| [Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models](https://arxiv.org/abs/2612.07779) | 2612.07779 |  |  |
+| [Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking](https://arxiv.org/abs/2612.07818) | 2612.07818 |  |  |
 
 ## Action-conditioned models and planning
 
@@ -378,6 +380,9 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models](https://arxiv.org/abs/2612.04158) | 2612.04158 |  |  |
 | [Exploration through Splicing](https://arxiv.org/abs/2612.06076) | 2612.06076 |  |  |
 | [Decodable, Not Transferable: Latent Actions Across Worlds](https://arxiv.org/abs/2612.06101) | 2612.06101 |  |  |
+| [Detection Is Free, Diagnosis Is Not:Externally Validated Failure Characterization for Latent World Models](https://arxiv.org/abs/2612.07580) | 2612.07580 |  |  |
+| [Beyond Pixels: Grounding Video World Models with State-Centric Information](https://arxiv.org/abs/2612.07837) | 2612.07837 |  |  |
+| [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941) | 2612.07941 |  | [kdwonn/DPC](https://github.com/kdwonn/DPC) |
 
 ## Latent dynamics, physics structure and theory
 
@@ -558,7 +563,7 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [SplatWAM: Splatting World Action Models for Real-Time 3D Imagination](https://arxiv.org/abs/2611.33467) | 2611.33467 |  |  |
 | [Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation](https://arxiv.org/abs/2611.33993) | 2611.33993 |  |  |
 | [Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics](https://arxiv.org/abs/2611.34644) | 2611.34644 |  |  |
-| [Mundo: Towards Customizable World Models](https://arxiv.org/abs/2611.37932) | 2611.37932 |  |  |
+| [Mundo: Towards Customizable World Models](https://arxiv.org/abs/2611.37932) | 2611.37932 |  | [Luo-Yihang/Mundo](https://github.com/Luo-Yihang/Mundo) |
 | [GenLPO: Generation-Informed Local Preference Optimization for Driving World Models](https://arxiv.org/abs/2611.38965) | 2611.38965 |  |  |
 | [ActTrail: Action-Faithful Video World Modeling with Predicted Point Trajectories](https://arxiv.org/abs/2611.40621) | 2611.40621 |  |  |
 | [Supervise Relations, Not Answers: Relational State Identification for Spatial World Models](https://arxiv.org/abs/2611.41228) | 2611.41228 |  |  |
@@ -566,7 +571,7 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction](https://arxiv.org/abs/2611.41536) | 2611.41536 |  |  |
 | [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) | 2611.41643 |  | [HorizonRobotics/HoloMotion](https://github.com/HorizonRobotics/HoloMotion) |
 | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | 2611.41729 |  | [chenhongjin811/NavCWM-Code](https://github.com/chenhongjin811/NavCWM-Code) |
-| [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797) | 2611.41797 |  |  |
+| [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797) | 2611.41797 |  | [vlm-as-policy/RoMA](https://github.com/vlm-as-policy/RoMA) |
 | [World Turing Machine: Learning Read-Write Memory for 3D Worlds](https://arxiv.org/abs/2612.00140) | 2612.00140 |  |  |
 | [Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation](https://arxiv.org/abs/2612.01845) | 2612.01845 |  |  |
 | [CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models](https://arxiv.org/abs/2612.02452) | 2612.02452 |  |  |
