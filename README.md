@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 7 December 2026.
+Last updated: 8 December 2026.
 
 ## Surveys and position papers
 
@@ -163,6 +163,15 @@ The core joint-embedding predictive architectures and their training objectives 
 | [Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology](https://arxiv.org/abs/2612.05651) | 2612.05651 |  | [lischilpp/seq-jepa-dense](https://github.com/lischilpp/seq-jepa-dense) |
 | [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223) | 2612.06223 |  |  |
 | [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](https://arxiv.org/abs/2612.06312) | 2612.06312 |  | [PLAN-Lab/WDDQ](https://github.com/PLAN-Lab/WDDQ) |
+| [THING: Driving Frozen Vision-Based Robot Policies by Active Touch](https://arxiv.org/abs/2612.09138) | 2612.09138 |  |  |
+| [Out of Sight, Out of Place: Colour Survives Occlusion in Video-Language Models, Location Does Not](https://arxiv.org/abs/2612.09192) | 2612.09192 |  | [GiulioTrovato/OutOfSightOutOfPlace](https://github.com/GiulioTrovato/OutOfSightOutOfPlace) |
+| [Upshot: Measuring and Repairing Action Consequences in Game World Models](https://arxiv.org/abs/2612.09260) | 2612.09260 |  |  |
+| [LURIA: Cognition-Aware Anatomy-Guided JEPA for Neurodegenerative Representation Learning](https://arxiv.org/abs/2612.09329) | 2612.09329 |  |  |
+| [Acting Without Knowing: Multimodal Models Do Not Yet Understand the Consequences of Their Actions](https://arxiv.org/abs/2612.10187) | 2612.10187 |  | [vp-2026/virtual_physics](https://github.com/vp-2026/virtual_physics) |
+| [Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control](https://arxiv.org/abs/2612.10340) | 2612.10340 |  |  |
+| [Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors](https://arxiv.org/abs/2612.11367) | 2612.11367 |  | [gensyn-ai/realistic-not-reactive](https://github.com/gensyn-ai/realistic-not-reactive) |
+| [Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations](https://arxiv.org/abs/2612.11450) | 2612.11450 |  |  |
+| [LLMs Hallucinate by Construction: The Neuroscience of Confabulation, Cortical Mitosis and Strange Dreams](https://arxiv.org/abs/2612.11563) | 2612.11563 |  |  |
 
 ## Robotics and aerial applications
 
@@ -247,6 +256,11 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159) | 2612.06159 |  |  |
 | [Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models](https://arxiv.org/abs/2612.07779) | 2612.07779 |  |  |
 | [Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking](https://arxiv.org/abs/2612.07818) | 2612.07818 |  |  |
+| [EVA: Geometry-Grounded Sparse Planning for Robotic Manipulation](https://arxiv.org/abs/2612.09399) | 2612.09399 |  |  |
+| [Single-Image Avatars as Neural Dynamical Systems](https://arxiv.org/abs/2612.10476) | 2612.10476 |  |  |
+| [R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects](https://arxiv.org/abs/2612.11634) | 2612.11634 |  |  |
+| [UniWAVE: Unifying World as Video for Embodied Intelligence](https://arxiv.org/abs/2612.11656) | 2612.11656 |  | [joshmiao/UniWAVE](https://github.com/joshmiao/UniWAVE) |
+| [PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection](https://arxiv.org/abs/2612.11664) | 2612.11664 |  |  |
 
 ## Action-conditioned models and planning
 
@@ -383,6 +397,12 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Detection Is Free, Diagnosis Is Not:Externally Validated Failure Characterization for Latent World Models](https://arxiv.org/abs/2612.07580) | 2612.07580 |  |  |
 | [Beyond Pixels: Grounding Video World Models with State-Centric Information](https://arxiv.org/abs/2612.07837) | 2612.07837 |  |  |
 | [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941) | 2612.07941 |  | [kdwonn/DPC](https://github.com/kdwonn/DPC) |
+| [Δ-Plan: World-Model Planning Before the Next Frame via Differential Solution Tracking](https://arxiv.org/abs/2612.08946) | 2612.08946 |  |  |
+| [Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand with an Acoustic World Model](https://arxiv.org/abs/2612.09437) | 2612.09437 |  |  |
+| [SoundMimic: Tracking Hand Motion and Contact Sound through a Differentiable Acoustic World Model](https://arxiv.org/abs/2612.09444) | 2612.09444 |  |  |
+| [Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation](https://arxiv.org/abs/2612.09464) | 2612.09464 |  |  |
+| [Zero-Shot Control from Latent World Models via Compiled Transition Memory](https://arxiv.org/abs/2612.09657) | 2612.09657 |  | [fndrkanlayte/jepa_cts](https://github.com/fndrkanlayte/jepa_cts) |
+| [W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts](https://arxiv.org/abs/2612.11015) | 2612.11015 |  |  |
 
 ## Latent dynamics, physics structure and theory
 
@@ -486,6 +506,9 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules](https://arxiv.org/abs/2612.04886) | 2612.04886 |  |  |
 | [WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model](https://arxiv.org/abs/2612.04901) | 2612.04901 |  |  |
 | [ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://arxiv.org/abs/2612.05986) | 2612.05986 |  |  |
+| [LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559) | 2612.10559 |  |  |
+| [NFL-World: A Multimodal World Model for Understanding American Football Plays](https://arxiv.org/abs/2612.10827) | 2612.10827 |  |  |
+| [Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models](https://arxiv.org/abs/2612.11606) | 2612.11606 |  | [TalOved1/Short_Hops_WM](https://github.com/TalOved1/Short_Hops_WM) |
 
 ## 3D, spatial and object-centric models
 
@@ -584,6 +607,10 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance](https://arxiv.org/abs/2612.04926) | 2612.04926 |  |  |
 | [Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching](https://arxiv.org/abs/2612.05187) | 2612.05187 |  | [cuijianxun/MinSu-WAM](https://github.com/cuijianxun/MinSu-WAM) |
 | [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396) | 2612.05396 |  | [meituan-longcat/WBench](https://github.com/meituan-longcat/WBench) |
+| [Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors](https://arxiv.org/abs/2612.09618) | 2612.09618 |  |  |
+| [Decoupling Spatial Memory in Navigation World Models](https://arxiv.org/abs/2612.09794) | 2612.09794 |  |  |
+| [From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model](https://arxiv.org/abs/2612.10326) | 2612.10326 |  | [AricLau07/ST-CWM-A-Spatiotemporal-Code-World-Mode](https://github.com/AricLau07/ST-CWM-A-Spatiotemporal-Code-World-Mode) |
+| [Placing the Bottleneck: Spatial Latent Scene Representations for World Models](https://arxiv.org/abs/2612.11483) | 2612.11483 |  |  |
 
 ## Related non-JEPA world models
 
