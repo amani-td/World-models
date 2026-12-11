@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 10 December 2026.
+Last updated: 11 December 2026.
 
 ## Surveys and position papers
 
@@ -181,6 +181,8 @@ The core joint-embedding predictive architectures and their training objectives 
 | [Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation](https://arxiv.org/abs/2612.13337) | 2612.13337 |  |  |
 | [GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests](https://arxiv.org/abs/2612.14080) | 2612.14080 |  | [comidan/agent-gait](https://github.com/comidan/agent-gait) |
 | [Replacing QKV with a Comparison Operator](https://arxiv.org/abs/2612.14672) | 2612.14672 |  |  |
+| [Running a Lap Until LLMs Output the Same Word: Language Models Converge Faster and More Directly Than Humans in As One](https://arxiv.org/abs/2612.15785) | 2612.15785 |  |  |
+| [QuadGlyph-JEPA: Visual Market Encodings, Matched Pretraining Controls, and an Empirical Test of Target Alignment on Listed Equities](https://arxiv.org/abs/2612.16795) | 2612.16795 |  | [mohankreddy/quadglyph-jepa](https://github.com/mohankreddy/quadglyph-jepa) |
 
 ## Robotics and aerial applications
 
@@ -275,6 +277,9 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal](https://arxiv.org/abs/2612.14367) | 2612.14367 |  |  |
 | [AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models](https://arxiv.org/abs/2612.15008) | 2612.15008 |  |  |
 | [MoLaW: Motion-Aligned Laplace-Pole Memory with Wavelet Refinement for All-in-One Video Restoration](https://arxiv.org/abs/2612.15315) | 2612.15315 |  | [theflash987/MoLaW](https://github.com/theflash987/MoLaW) |
+| [Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation](https://arxiv.org/abs/2612.15907) | 2612.15907 |  |  |
+| [Vfly: Learning Visual Dynamics for Drone Flight](https://arxiv.org/abs/2612.16377) | 2612.16377 |  |  |
+| [Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206) | 2612.17206 |  |  |
 
 ## Action-conditioned models and planning
 
@@ -426,6 +431,11 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Conditioning on Control: A Latent World Model for Cross-Plant Anomaly Detection](https://arxiv.org/abs/2612.14630) | 2612.14630 |  |  |
 | [MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies](https://arxiv.org/abs/2612.14899) | 2612.14899 |  |  |
 | [RoboExam: A Shared-Task Benchmark for Robotic Components and Systems](https://arxiv.org/abs/2612.15228) | 2612.15228 |  |  |
+| [BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy](https://arxiv.org/abs/2612.16041) | 2612.16041 |  |  |
+| [ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models](https://arxiv.org/abs/2612.16079) | 2612.16079 |  |  |
+| [Transfer Learning of Plasma Dynamics Models across Tokamaks via Explicit-Latent Representations](https://arxiv.org/abs/2612.16452) | 2612.16452 |  |  |
+| [Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models](https://arxiv.org/abs/2612.16972) | 2612.16972 |  |  |
+| [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132) | 2612.17132 |  | [ky-ji/WM4VLA](https://github.com/ky-ji/WM4VLA) |
 
 ## Latent dynamics, physics structure and theory
 
@@ -535,6 +545,9 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction](https://arxiv.org/abs/2612.12429) | 2612.12429 |  |  |
 | [QuMUSE: Generative Pretraining from Local Measurements for Characterizing Quantum Many-Body Ground States](https://arxiv.org/abs/2612.14451) | 2612.14451 |  |  |
 | [Wireless World Model Toward AI-Native Air Interfaces: A Multimodal Foundation Model forGeneralizable Physical-Layer Intelligence](https://arxiv.org/abs/2612.14476) | 2612.14476 |  | [Yuhangnudt/Wireless-World-Model](https://github.com/Yuhangnudt/Wireless-World-Model) |
+| [Differentiable renewal networks for learning interpretable non-Markovian dynamics](https://arxiv.org/abs/2612.16195) | 2612.16195 |  | [AI-MathPhys/diff-renewal-network](https://github.com/AI-MathPhys/diff-renewal-network) |
+| [Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction](https://arxiv.org/abs/2612.16728) | 2612.16728 |  |  |
+| [Asymptotically Optimal Sampling Grids for Bilinear Control Systems with Application to Open Quantum Systems](https://arxiv.org/abs/2612.16753) | 2612.16753 |  |  |
 
 ## 3D, spatial and object-centric models
 
@@ -644,6 +657,10 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models](https://arxiv.org/abs/2612.13170) | 2612.13170 |  | [ActRefiner/actrefiner.github.io](https://github.com/ActRefiner/actrefiner.github.io) |
 | [What Memory Do World Models Need?](https://arxiv.org/abs/2612.13504) | 2612.13504 |  | [Aswhalefall/AptMem](https://github.com/Aswhalefall/AptMem) |
 | [WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](https://arxiv.org/abs/2612.15307) | 2612.15307 |  |  |
+| [Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning](https://arxiv.org/abs/2612.16144) | 2612.16144 |  |  |
+| [PersistentMem: Continual 3D Memory for Long-Horizon Video World Models](https://arxiv.org/abs/2612.16990) | 2612.16990 |  |  |
+| [Boosting Driving World Models with LiDAR Supervision](https://arxiv.org/abs/2612.17126) | 2612.17126 |  | [valeoai/JoLI](https://github.com/valeoai/JoLI) |
+| [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://arxiv.org/abs/2612.17181) | 2612.17181 |  | [Halley-Lab/Awesome-3D-Coding](https://github.com/Halley-Lab/Awesome-3D-Coding) |
 
 ## Related non-JEPA world models
 
