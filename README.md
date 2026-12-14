@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 11 December 2026.
+Last updated: 14 December 2026.
 
 ## Surveys and position papers
 
@@ -175,7 +175,7 @@ The core joint-embedding predictive architectures and their training objectives 
 | [One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models](https://arxiv.org/abs/2612.11970) | 2612.11970 |  |  |
 | [RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model](https://arxiv.org/abs/2612.12818) | 2612.12818 |  |  |
 | [MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling](https://arxiv.org/abs/2612.13011) | 2612.13011 |  | [sagileo/MoBridge](https://github.com/sagileo/MoBridge) |
-| [vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](https://arxiv.org/abs/2612.13120) | 2612.13120 |  | rocPAI-Forge/vla-hip (announced, not public yet) |
+| [vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](https://arxiv.org/abs/2612.13120) | 2612.13120 |  | [rocPAI-Forge/vla-hip](https://github.com/rocPAI-Forge/vla-hip) |
 | [JanusWorld: Your World Generator is Also a World Memorizer](https://arxiv.org/abs/2612.13205) | 2612.13205 |  |  |
 | [Height-Aware World Modeling for Continuous Vision-and-Language Navigation](https://arxiv.org/abs/2612.13264) | 2612.13264 |  |  |
 | [Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation](https://arxiv.org/abs/2612.13337) | 2612.13337 |  |  |
@@ -304,7 +304,7 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Hierarchical Planning with Latent World Models](https://arxiv.org/abs/2604.03208) | 2604.03208 | CoRL 2026 (accepted) | [kevinghst/HWM_PLDM](https://github.com/kevinghst/HWM_PLDM)<br>[lonerapier/wm](https://github.com/lonerapier/wm) (unofficial) |
 | [ELVIS: Ensemble-Calibrated Latent Imagination for Long-Horizon Visual MPC](https://arxiv.org/abs/2605.04709) | 2605.04709 | [RSS 2026](https://doi.org/10.15607/rss.2026.xxii.182) |  |
 | [PLUME: Probabilistic Latent Unified World Modeling and Parameter Estimation for Multi-Finger Manipulation](https://arxiv.org/abs/2606.11396) | 2606.11396 |  |  |
-| [Delta-JEPA: Learning Action-Sensitive World Models via Latent Difference Decoding](https://arxiv.org/abs/2606.31232) | 2606.31232 |  |  |
+| [Delta-JEPA: Learning Action-Sensitive World Models via Latent Difference Decoding](https://arxiv.org/abs/2606.31232) | 2606.31232 |  | [abhayrokkam/unofficial-delta-jepa](https://github.com/abhayrokkam/unofficial-delta-jepa) (unofficial) |
 | [Temporal-Distance JEPA: Plan-Aware Representation Learning for Latent World Model Predictive Control](https://arxiv.org/abs/2607.25337) | 2607.25337 |  | [HKBU-KnowComp/Temporal-Distance-JEPA](https://github.com/HKBU-KnowComp/Temporal-Distance-JEPA)<br>[omelas-tech/wm-eval](https://github.com/omelas-tech/wm-eval) (unofficial)<br>[lonerapier/wm](https://github.com/lonerapier/wm) (unofficial) |
 | [JEPA-WAM: Learning Vision-Language-Action Policies with Joint-Embedding World Modeling](https://arxiv.org/abs/2608.09381) | 2608.09381 |  | [SpriteWithoutIce/JEPA_WAM](https://github.com/SpriteWithoutIce/JEPA_WAM) |
 | [StageWAM: Joint-Embedding Stage Prediction for World-Action Models in Robot Manipulation](https://arxiv.org/abs/2608.10780) | 2608.10780 |  |  |
@@ -394,14 +394,14 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Rethinking Planning Recovery in Quantized Latent World Models](https://arxiv.org/abs/2611.40265) | 2611.40265 |  |  |
 | [Slow-Feature Goal Scoring for Planning and Steering Manipulation Policies with World Models](https://arxiv.org/abs/2611.40497) | 2611.40497 |  |  |
 | [LiND-JEPA: Structured Linear-Nonlinear Dynamics for Latent World Models](https://arxiv.org/abs/2611.40543) | 2611.40543 |  | [shenhongxu123/LiND-JEPA](https://github.com/shenhongxu123/LiND-JEPA) |
-| [WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception](https://arxiv.org/abs/2611.41697) | 2611.41697 |  |  |
+| [WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception](https://arxiv.org/abs/2611.41697) | 2611.41697 |  | [Ytydt-Reuz/WB-RSI](https://github.com/Ytydt-Reuz/WB-RSI) |
 | [A Vision for Hierarchical World Models for City-Scale Intelligence](https://arxiv.org/abs/2612.00420) | 2612.00420 |  |  |
 | [Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence](https://arxiv.org/abs/2612.00432) | 2612.00432 |  |  |
 | [Linearize the World: A Linear-Quadratic Control Framework for World Models](https://arxiv.org/abs/2612.00552) | 2612.00552 |  |  |
 | [Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation](https://arxiv.org/abs/2612.00636) | 2612.00636 |  |  |
 | [Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning](https://arxiv.org/abs/2612.00695) | 2612.00695 |  |  |
 | [ReKAP: Residual Koopman Adaptation of Pretrained World Models](https://arxiv.org/abs/2612.00711) | 2612.00711 |  |  |
-| [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://arxiv.org/abs/2612.00978) | 2612.00978 |  |  |
+| [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://arxiv.org/abs/2612.00978) | 2612.00978 |  | [kairos-agi/kairos32](https://github.com/kairos-agi/kairos32) |
 | [ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts](https://arxiv.org/abs/2612.01237) | 2612.01237 |  |  |
 | [Imagine, Don't Narrate: The Generative Bottleneck in World Models of Interaction Dynamics](https://arxiv.org/abs/2612.01242) | 2612.01242 |  | [flybits/social-jepa](https://github.com/flybits/social-jepa) |
 | [DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation](https://arxiv.org/abs/2612.01411) | 2612.01411 |  |  |
@@ -414,7 +414,7 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Exploration through Splicing](https://arxiv.org/abs/2612.06076) | 2612.06076 |  |  |
 | [Decodable, Not Transferable: Latent Actions Across Worlds](https://arxiv.org/abs/2612.06101) | 2612.06101 |  |  |
 | [Detection Is Free, Diagnosis Is Not:Externally Validated Failure Characterization for Latent World Models](https://arxiv.org/abs/2612.07580) | 2612.07580 |  |  |
-| [Beyond Pixels: Grounding Video World Models with State-Centric Information](https://arxiv.org/abs/2612.07837) | 2612.07837 |  |  |
+| [Beyond Pixels: Grounding Video World Models with State-Centric Information](https://arxiv.org/abs/2612.07837) | 2612.07837 |  | [kyutai-labs/beyondpixels](https://github.com/kyutai-labs/beyondpixels) |
 | [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941) | 2612.07941 |  | [kdwonn/DPC](https://github.com/kdwonn/DPC) |
 | [Δ-Plan: World-Model Planning Before the Next Frame via Differential Solution Tracking](https://arxiv.org/abs/2612.08946) | 2612.08946 |  |  |
 | [Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand with an Acoustic World Model](https://arxiv.org/abs/2612.09437) | 2612.09437 |  |  |
@@ -426,7 +426,7 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Kinodynamic Motion Diffusion via Temporal-Difference Learning](https://arxiv.org/abs/2612.12040) | 2612.12040 |  |  |
 | [Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization](https://arxiv.org/abs/2612.12812) | 2612.12812 |  |  |
 | [GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling](https://arxiv.org/abs/2612.13192) | 2612.13192 |  |  |
-| [VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models](https://arxiv.org/abs/2612.13611) | 2612.13611 |  |  |
+| [VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models](https://arxiv.org/abs/2612.13611) | 2612.13611 |  | [hu-zijing/VAGA](https://github.com/hu-zijing/VAGA) |
 | [Back to Structure: Refining Object State Predictions in World Models with Latent Graph Representations](https://arxiv.org/abs/2612.14321) | 2612.14321 |  |  |
 | [Conditioning on Control: A Latent World Model for Cross-Plant Anomaly Detection](https://arxiv.org/abs/2612.14630) | 2612.14630 |  |  |
 | [MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies](https://arxiv.org/abs/2612.14899) | 2612.14899 |  |  |
@@ -527,14 +527,14 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics](https://arxiv.org/abs/2611.37579) | 2611.37579 |  |  |
 | [Direct gradient modelling for efficient port-Hamiltonian neural networks](https://arxiv.org/abs/2611.39631) | 2611.39631 |  | [jsarkilahti/direct_gradient_modelling](https://github.com/jsarkilahti/direct_gradient_modelling) |
 | [Hamilton-Jacobi Networks: Unifying Conserved-Quantity Discovery and Symplectic Trajectory Prediction](https://arxiv.org/abs/2611.40029) | 2611.40029 |  | [thomasGR9/Hamilton_Jacobi_NN](https://github.com/thomasGR9/Hamilton_Jacobi_NN) |
-| [StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Latent Reasoning in Language Models](https://arxiv.org/abs/2611.40377) | 2611.40377 |  |  |
+| [StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Latent Reasoning in Language Models](https://arxiv.org/abs/2611.40377) | 2611.40377 |  | [afz225/stepjepa](https://github.com/afz225/stepjepa) |
 | [FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos](https://arxiv.org/abs/2611.40406) | 2611.40406 |  |  |
 | [Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data](https://arxiv.org/abs/2611.41696) | 2611.41696 |  | [galilai-group/platonic-reasoning](https://github.com/galilai-group/platonic-reasoning) |
 | [From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making](https://arxiv.org/abs/2612.03548) | 2612.03548 |  |  |
 | [Spectral Bias in Linear Port-Hamiltonian System Identification](https://arxiv.org/abs/2612.03655) | 2612.03655 |  |  |
 | [Neural Energy Pumping-Damping: Underactuated Orbital Stabilisation With Approximate Matching](https://arxiv.org/abs/2612.03669) | 2612.03669 |  | ombrook/Neural-Energy-Pumping-Damping (announced, not public yet) |
 | [C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer](https://arxiv.org/abs/2612.03677) | 2612.03677 |  |  |
-| [Behavioral Hijacking of World Models](https://arxiv.org/abs/2612.04135) | 2612.04135 |  |  |
+| [Behavioral Hijacking of World Models](https://arxiv.org/abs/2612.04135) | 2612.04135 |  | [OnionGreen123/SPiCA-prerelease](https://github.com/OnionGreen123/SPiCA-prerelease) |
 | [Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit](https://arxiv.org/abs/2612.04593) | 2612.04593 |  |  |
 | [Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules](https://arxiv.org/abs/2612.04886) | 2612.04886 |  |  |
 | [WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model](https://arxiv.org/abs/2612.04901) | 2612.04901 |  |  |
@@ -548,6 +548,8 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [Differentiable renewal networks for learning interpretable non-Markovian dynamics](https://arxiv.org/abs/2612.16195) | 2612.16195 |  | [AI-MathPhys/diff-renewal-network](https://github.com/AI-MathPhys/diff-renewal-network) |
 | [Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction](https://arxiv.org/abs/2612.16728) | 2612.16728 |  |  |
 | [Asymptotically Optimal Sampling Grids for Bilinear Control Systems with Application to Open Quantum Systems](https://arxiv.org/abs/2612.16753) | 2612.16753 |  |  |
+| [Decoding JEPAs in Ultrasound Imaging](https://arxiv.org/abs/2612.18609) | 2612.18609 |  | [mcrespo-a/DecJEPA](https://github.com/mcrespo-a/DecJEPA) |
+| [Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2](https://arxiv.org/abs/2612.18975) | 2612.18975 |  |  |
 
 ## 3D, spatial and object-centric models
 
