@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 14 December 2026.
+Last updated: 15 December 2026.
 
 ## Surveys and position papers
 
@@ -183,6 +183,11 @@ The core joint-embedding predictive architectures and their training objectives 
 | [Replacing QKV with a Comparison Operator](https://arxiv.org/abs/2612.14672) | 2612.14672 |  |  |
 | [Running a Lap Until LLMs Output the Same Word: Language Models Converge Faster and More Directly Than Humans in As One](https://arxiv.org/abs/2612.15785) | 2612.15785 |  |  |
 | [QuadGlyph-JEPA: Visual Market Encodings, Matched Pretraining Controls, and an Empirical Test of Target Alignment on Listed Equities](https://arxiv.org/abs/2612.16795) | 2612.16795 |  | [mohankreddy/quadglyph-jepa](https://github.com/mohankreddy/quadglyph-jepa) |
+| [Planning Far by Imagining Near: Long-Horizon Control with Short-Horizon World Models](https://arxiv.org/abs/2612.20149) | 2612.20149 |  |  |
+| [JEPO: Preference Optimization for the Latent Ranking of Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.21055) | 2612.21055 |  | [baoware/jepo](https://github.com/baoware/jepo) |
+| [Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models](https://arxiv.org/abs/2612.21260) | 2612.21260 |  | [Zihan-Zoe/PreplayWM](https://github.com/Zihan-Zoe/PreplayWM) |
+| [Physics-Aware World Model and Grouped MPPI Control for Product Firing Quality in a Roller Kiln Physics Twin](https://arxiv.org/abs/2612.21472) | 2612.21472 |  |  |
+| [ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling](https://arxiv.org/abs/2612.22746) | 2612.22746 |  | [AFARI-Research/ReWAM](https://github.com/AFARI-Research/ReWAM) |
 
 ## Robotics and aerial applications
 
@@ -280,6 +285,7 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation](https://arxiv.org/abs/2612.15907) | 2612.15907 |  |  |
 | [Vfly: Learning Visual Dynamics for Drone Flight](https://arxiv.org/abs/2612.16377) | 2612.16377 |  |  |
 | [Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206) | 2612.17206 |  |  |
+| [GeoBanana: Unified Generative Learning for Remote Sensing Perception](https://arxiv.org/abs/2612.20380) | 2612.20380 |  |  |
 
 ## Action-conditioned models and planning
 
@@ -436,6 +442,9 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Transfer Learning of Plasma Dynamics Models across Tokamaks via Explicit-Latent Representations](https://arxiv.org/abs/2612.16452) | 2612.16452 |  |  |
 | [Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models](https://arxiv.org/abs/2612.16972) | 2612.16972 |  |  |
 | [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132) | 2612.17132 |  | [ky-ji/WM4VLA](https://github.com/ky-ji/WM4VLA) |
+| [Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models](https://arxiv.org/abs/2612.20272) | 2612.20272 |  | [DanHrmti/TeLAWM](https://github.com/DanHrmti/TeLAWM) |
+| [Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models](https://arxiv.org/abs/2612.22322) | 2612.22322 |  | [rzh-98/planning-from-imitation](https://github.com/rzh-98/planning-from-imitation) |
+| [Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning](https://arxiv.org/abs/2612.22331) | 2612.22331 |  |  |
 
 ## Latent dynamics, physics structure and theory
 
@@ -550,6 +559,10 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [Asymptotically Optimal Sampling Grids for Bilinear Control Systems with Application to Open Quantum Systems](https://arxiv.org/abs/2612.16753) | 2612.16753 |  |  |
 | [Decoding JEPAs in Ultrasound Imaging](https://arxiv.org/abs/2612.18609) | 2612.18609 |  | [mcrespo-a/DecJEPA](https://github.com/mcrespo-a/DecJEPA) |
 | [Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2](https://arxiv.org/abs/2612.18975) | 2612.18975 |  |  |
+| [From Pixels to Structure: Compact State-Space Memory for Video World Models](https://arxiv.org/abs/2612.21326) | 2612.21326 |  |  |
+| [PWM: Supply--Demand-Informed Conditional Koopman World Model for Probabilistic Electricity Forecasting](https://arxiv.org/abs/2612.21397) | 2612.21397 |  |  |
+| [I-HWM: Identifiable Phase Space for Hamiltonian World Models](https://arxiv.org/abs/2612.22529) | 2612.22529 |  | [Stellaris167/I-HWM](https://github.com/Stellaris167/I-HWM) |
+| [Operator Language Model: a world model of PDEs with the precision of numerical solvers](https://arxiv.org/abs/2612.22806) | 2612.22806 |  |  |
 
 ## 3D, spatial and object-centric models
 
@@ -663,6 +676,11 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [PersistentMem: Continual 3D Memory for Long-Horizon Video World Models](https://arxiv.org/abs/2612.16990) | 2612.16990 |  |  |
 | [Boosting Driving World Models with LiDAR Supervision](https://arxiv.org/abs/2612.17126) | 2612.17126 |  | [valeoai/JoLI](https://github.com/valeoai/JoLI) |
 | [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://arxiv.org/abs/2612.17181) | 2612.17181 |  | [Halley-Lab/Awesome-3D-Coding](https://github.com/Halley-Lab/Awesome-3D-Coding) |
+| [RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation](https://arxiv.org/abs/2612.20098) | 2612.20098 | [IEEE Transactions on Geoscience and Remote Sensing 2026](https://doi.org/10.1109/tgrs.2026.3762890) |  |
+| [World Models as Non-Fading Diversity: Probabilistic 3D JEPA for Hybrid Digital-Analog Semantic Communication](https://arxiv.org/abs/2612.20446) | 2612.20446 |  |  |
+| [Fast World Models Without Losing Sight of Objects](https://arxiv.org/abs/2612.20875) | 2612.20875 |  |  |
+| [360°-JEPA: Latent Prediction Is All You Need](https://arxiv.org/abs/2612.22573) | 2612.22573 |  |  |
+| [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://arxiv.org/abs/2612.22951) | 2612.22951 |  |  |
 
 ## Related non-JEPA world models
 
