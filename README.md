@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 15 December 2026.
+Last updated: 16 December 2026.
 
 ## Surveys and position papers
 
@@ -188,6 +188,12 @@ The core joint-embedding predictive architectures and their training objectives 
 | [Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models](https://arxiv.org/abs/2612.21260) | 2612.21260 |  | [Zihan-Zoe/PreplayWM](https://github.com/Zihan-Zoe/PreplayWM) |
 | [Physics-Aware World Model and Grouped MPPI Control for Product Firing Quality in a Roller Kiln Physics Twin](https://arxiv.org/abs/2612.21472) | 2612.21472 |  |  |
 | [ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling](https://arxiv.org/abs/2612.22746) | 2612.22746 |  | [AFARI-Research/ReWAM](https://github.com/AFARI-Research/ReWAM) |
+| [Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos](https://arxiv.org/abs/2612.23185) | 2612.23185 |  |  |
+| [From Offline Trajectories to Online Adaptation: A Multimodal JEPA Pretraining Study on Pokemon Red](https://arxiv.org/abs/2612.24160) | 2612.24160 |  | [sirCamp/jepa-pokemon-red](https://github.com/sirCamp/jepa-pokemon-red) |
+| [Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings](https://arxiv.org/abs/2612.24257) | 2612.24257 |  |  |
+| [Action as anchor: Constructing global structure through closed loops from the inside-out](https://arxiv.org/abs/2612.24276) | 2612.24276 |  | [0AegisShield0/Action-anchored-code-from-inside-out](https://github.com/0AegisShield0/Action-anchored-code-from-inside-out) |
+| [Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems](https://arxiv.org/abs/2612.24283) | 2612.24283 |  |  |
+| [BADAS-3-Edge: A Driving World Model That Runs on the Dashcam](https://arxiv.org/abs/2612.25011) | 2612.25011 |  |  |
 
 ## Robotics and aerial applications
 
@@ -286,6 +292,7 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [Vfly: Learning Visual Dynamics for Drone Flight](https://arxiv.org/abs/2612.16377) | 2612.16377 |  |  |
 | [Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206) | 2612.17206 |  |  |
 | [GeoBanana: Unified Generative Learning for Remote Sensing Perception](https://arxiv.org/abs/2612.20380) | 2612.20380 |  |  |
+| [TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization](https://arxiv.org/abs/2612.25006) | 2612.25006 |  |  |
 
 ## Action-conditioned models and planning
 
@@ -445,6 +452,8 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models](https://arxiv.org/abs/2612.20272) | 2612.20272 |  | [DanHrmti/TeLAWM](https://github.com/DanHrmti/TeLAWM) |
 | [Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models](https://arxiv.org/abs/2612.22322) | 2612.22322 |  | [rzh-98/planning-from-imitation](https://github.com/rzh-98/planning-from-imitation) |
 | [Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning](https://arxiv.org/abs/2612.22331) | 2612.22331 |  |  |
+| [Rollout or Routine? A Frozen V-JEPA Predictor versus Workflow Priors for Surgical Step Anticipation](https://arxiv.org/abs/2612.23371) | 2612.23371 |  |  |
+| [Dream Exploitation in World-Model Controllers: A Controlled Study of Recurrent and Continuous-Time Memories on CarRacing](https://arxiv.org/abs/2612.24269) | 2612.24269 |  | [arpittkhandelwal/time-warped-dreams](https://github.com/arpittkhandelwal/time-warped-dreams) |
 
 ## Latent dynamics, physics structure and theory
 
@@ -563,6 +572,11 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [PWM: Supply--Demand-Informed Conditional Koopman World Model for Probabilistic Electricity Forecasting](https://arxiv.org/abs/2612.21397) | 2612.21397 |  |  |
 | [I-HWM: Identifiable Phase Space for Hamiltonian World Models](https://arxiv.org/abs/2612.22529) | 2612.22529 |  | [Stellaris167/I-HWM](https://github.com/Stellaris167/I-HWM) |
 | [Operator Language Model: a world model of PDEs with the precision of numerical solvers](https://arxiv.org/abs/2612.22806) | 2612.22806 |  |  |
+| [SolarJEPA: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment](https://arxiv.org/abs/2612.24096) | 2612.24096 |  |  |
+| [World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation](https://arxiv.org/abs/2612.24587) | 2612.24587 |  |  |
+| [Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors](https://arxiv.org/abs/2612.24874) | 2612.24874 |  |  |
+| [Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models](https://arxiv.org/abs/2612.24987) | 2612.24987 |  |  |
+| [World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration](https://arxiv.org/abs/2612.25117) | 2612.25117 |  |  |
 
 ## 3D, spatial and object-centric models
 
@@ -681,6 +695,10 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [Fast World Models Without Losing Sight of Objects](https://arxiv.org/abs/2612.20875) | 2612.20875 |  |  |
 | [360°-JEPA: Latent Prediction Is All You Need](https://arxiv.org/abs/2612.22573) | 2612.22573 |  |  |
 | [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://arxiv.org/abs/2612.22951) | 2612.22951 |  |  |
+| [Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space](https://arxiv.org/abs/2612.23913) | 2612.23913 |  |  |
+| [SphereShift-JEPA: Difficulty-Guided Spherical Mask Shifting for Panoramic Representation Learning](https://arxiv.org/abs/2612.24306) | 2612.24306 |  |  |
+| [Film World Model: Films as Observations of Executable Worlds](https://arxiv.org/abs/2612.24488) | 2612.24488 |  |  |
+| [Tour the World Using Internet Photos](https://arxiv.org/abs/2612.25140) | 2612.25140 |  |  |
 
 ## Related non-JEPA world models
 
