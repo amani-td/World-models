@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 17 December 2026.
+Last updated: 18 December 2026.
 
 ## Surveys and position papers
 
@@ -199,6 +199,11 @@ The core joint-embedding predictive architectures and their training objectives 
 | [Compress the Observation, Not the Representation: Context-Level Information Bottleneck for JEPA](https://arxiv.org/abs/2612.26729) | 2612.26729 |  |  |
 | [PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination](https://arxiv.org/abs/2612.26977) | 2612.26977 |  | [archerlzy123/PAWM-plus](https://github.com/archerlzy123/PAWM-plus) |
 | [HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction](https://arxiv.org/abs/2612.27022) | 2612.27022 |  |  |
+| [JEPA-SIM: Render-Free Closed-Loop Driving Simulation](https://arxiv.org/abs/2612.27831) | 2612.27831 |  | [ZYT-AIM/jepa-sim](https://github.com/ZYT-AIM/jepa-sim) |
+| [Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models](https://arxiv.org/abs/2612.27869) | 2612.27869 |  |  |
+| [UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions](https://arxiv.org/abs/2612.28897) | 2612.28897 |  |  |
+| [Training Thermodynamic Language Models for Code by Semantic Mutational Learning](https://arxiv.org/abs/2612.29391) | 2612.29391 |  |  |
+| [Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.29447) | 2612.29447 |  | [mbzuai-oryx/S2-JEPA](https://github.com/mbzuai-oryx/S2-JEPA) |
 
 ## Robotics and aerial applications
 
@@ -300,6 +305,10 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization](https://arxiv.org/abs/2612.25006) | 2612.25006 |  |  |
 | [Context as Action: Composable Language Interventions for Time-Series World Models](https://arxiv.org/abs/2612.26681) | 2612.26681 |  |  |
 | [Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning](https://arxiv.org/abs/2612.26987) | 2612.26987 |  |  |
+| [DA-PHNO: Disturbance-Aware Port-Hamiltonian Neural ODE for Quadrotor Dynamics Modeling under Wind](https://arxiv.org/abs/2612.28078) | 2612.28078 |  |  |
+| [Connecting the Points: Trajectory-Constrained Inference for Event-Based Tiny Object Detection](https://arxiv.org/abs/2612.28083) | 2612.28083 |  |  |
+| [CrossViewReasoner: Spatial Reasoning for Active Perception](https://arxiv.org/abs/2612.28172) | 2612.28172 |  | [ZhongyaoTuo/CrossViewReasoner](https://github.com/ZhongyaoTuo/CrossViewReasoner) |
+| [CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model](https://arxiv.org/abs/2612.28519) | 2612.28519 |  |  |
 
 ## Action-conditioned models and planning
 
@@ -465,6 +474,16 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning](https://arxiv.org/abs/2612.26579) | 2612.26579 |  |  |
 | [Time Is a Rotation: JEPA with Unitary Spectral Dynamics for Multivariate Time Series](https://arxiv.org/abs/2612.26644) | 2612.26644 |  |  |
 | [Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops](https://arxiv.org/abs/2612.26944) | 2612.26944 |  |  |
+| [LeShell: Planning on the Gaussian Shell of LeWorldModel](https://arxiv.org/abs/2612.27309) | 2612.27309 |  | [JohnnyBoy1013/LeShell](https://github.com/JohnnyBoy1013/LeShell) |
+| [ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation](https://arxiv.org/abs/2612.27334) | 2612.27334 |  | [allenai/ToyBlocks](https://github.com/allenai/ToyBlocks) |
+| [Control-Aware Tokenization for Video World Models of Physical Interaction](https://arxiv.org/abs/2612.28335) | 2612.28335 |  | [xavihart/CAT](https://github.com/xavihart/CAT) |
+| [A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models](https://arxiv.org/abs/2612.28528) | 2612.28528 |  |  |
+| [RoboForcing: Streaming Action-Conditioned World Models across Embodiments](https://arxiv.org/abs/2612.28590) | 2612.28590 |  | [UNIA0735/roboforcing-code](https://github.com/UNIA0735/roboforcing-code) |
+| [SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning](https://arxiv.org/abs/2612.28804) | 2612.28804 |  |  |
+| [PhyState: From RGB to Physics-Grounded 4D Latent World Models](https://arxiv.org/abs/2612.28870) | 2612.28870 |  | [yuqunw/PhyState](https://github.com/yuqunw/PhyState) |
+| [DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network](https://arxiv.org/abs/2612.29191) | 2612.29191 |  |  |
+| [MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](https://arxiv.org/abs/2612.29441) | 2612.29441 |  |  |
+| [Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](https://arxiv.org/abs/2612.29444) | 2612.29444 |  | [umair1221/DARC](https://github.com/umair1221/DARC) |
 
 ## Latent dynamics, physics structure and theory
 
@@ -589,6 +608,11 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models](https://arxiv.org/abs/2612.24987) | 2612.24987 |  |  |
 | [World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration](https://arxiv.org/abs/2612.25117) | 2612.25117 |  |  |
 | [Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals](https://arxiv.org/abs/2612.26477) | 2612.26477 |  |  |
+| [Inside the Maze: Explicit Planning Costs for Navigation Latent World Models](https://arxiv.org/abs/2612.27870) | 2612.27870 |  |  |
+| [Multiple Shooting for Gradient-Based Planning with World Models](https://arxiv.org/abs/2612.27954) | 2612.27954 |  |  |
+| [Nambu World Model with Volume Preservation](https://arxiv.org/abs/2612.28314) | 2612.28314 |  |  |
+| [DyNeCo: Dynamics-Guided Predictive Compression of Neural Population Activity](https://arxiv.org/abs/2612.28624) | 2612.28624 |  |  |
+| [MosaicPFN: Behavioral Operator Tables for Agent World Modeling](https://arxiv.org/abs/2612.28765) | 2612.28765 |  | HKBU-KnowComp/MosaicPFN (announced, not public yet) |
 
 ## 3D, spatial and object-centric models
 
@@ -711,6 +735,10 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [SphereShift-JEPA: Difficulty-Guided Spherical Mask Shifting for Panoramic Representation Learning](https://arxiv.org/abs/2612.24306) | 2612.24306 |  |  |
 | [Film World Model: Films as Observations of Executable Worlds](https://arxiv.org/abs/2612.24488) | 2612.24488 |  |  |
 | [Tour the World Using Internet Photos](https://arxiv.org/abs/2612.25140) | 2612.25140 |  |  |
+| [MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds](https://arxiv.org/abs/2612.27264) | 2612.27264 |  |  |
+| [COMET: Compositional Memory for Temporally Consistent World Models](https://arxiv.org/abs/2612.28018) | 2612.28018 |  |  |
+| [Decoupled Latent Dynamics for Reconstruction-Free World Models](https://arxiv.org/abs/2612.28582) | 2612.28582 |  |  |
+| [LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models](https://arxiv.org/abs/2612.28941) | 2612.28941 |  | [EvoPhys-AI/LotusTea](https://github.com/EvoPhys-AI/LotusTea) |
 
 ## Related non-JEPA world models
 
