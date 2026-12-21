@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 18 December 2026.
+Last updated: 21 December 2026.
 
 ## Surveys and position papers
 
@@ -309,6 +309,7 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [Connecting the Points: Trajectory-Constrained Inference for Event-Based Tiny Object Detection](https://arxiv.org/abs/2612.28083) | 2612.28083 |  |  |
 | [CrossViewReasoner: Spatial Reasoning for Active Perception](https://arxiv.org/abs/2612.28172) | 2612.28172 |  | [ZhongyaoTuo/CrossViewReasoner](https://github.com/ZhongyaoTuo/CrossViewReasoner) |
 | [CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model](https://arxiv.org/abs/2612.28519) | 2612.28519 |  |  |
+| [Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics](https://arxiv.org/abs/2612.31136) | 2612.31136 |  |  |
 
 ## Action-conditioned models and planning
 
@@ -477,7 +478,7 @@ Models that predict the effect of actions and are used for planning or policy le
 | [LeShell: Planning on the Gaussian Shell of LeWorldModel](https://arxiv.org/abs/2612.27309) | 2612.27309 |  | [JohnnyBoy1013/LeShell](https://github.com/JohnnyBoy1013/LeShell) |
 | [ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation](https://arxiv.org/abs/2612.27334) | 2612.27334 |  | [allenai/ToyBlocks](https://github.com/allenai/ToyBlocks) |
 | [Control-Aware Tokenization for Video World Models of Physical Interaction](https://arxiv.org/abs/2612.28335) | 2612.28335 |  | [xavihart/CAT](https://github.com/xavihart/CAT) |
-| [A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models](https://arxiv.org/abs/2612.28528) | 2612.28528 |  |  |
+| [A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models](https://arxiv.org/abs/2612.28528) | 2612.28528 |  | [lijin686686/a2-jepa](https://github.com/lijin686686/a2-jepa) |
 | [RoboForcing: Streaming Action-Conditioned World Models across Embodiments](https://arxiv.org/abs/2612.28590) | 2612.28590 |  | [UNIA0735/roboforcing-code](https://github.com/UNIA0735/roboforcing-code) |
 | [SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning](https://arxiv.org/abs/2612.28804) | 2612.28804 |  |  |
 | [PhyState: From RGB to Physics-Grounded 4D Latent World Models](https://arxiv.org/abs/2612.28870) | 2612.28870 |  | [yuqunw/PhyState](https://github.com/yuqunw/PhyState) |
@@ -549,7 +550,7 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [Asymmetric Multimodal Learning with Decomposed JEPAs](https://arxiv.org/abs/2611.16639) | 2611.16639 |  | [Vixel2006/D-JEPA](https://github.com/Vixel2006/D-JEPA) |
 | [InertiaMPDD: Multimodal Personalized Depression Detection via Emotional Inertia-Inspired Dynamics Modeling](https://arxiv.org/abs/2611.16647) | 2611.16647 |  |  |
 | [BoBDeLaN: Bounded-Bandwidth Context Adaptation for Deep Lagrangian Robot Control](https://arxiv.org/abs/2611.21209) | 2611.21209 |  |  |
-| [SADL: On the Demand-Supply Geometry of Representation Collapse](https://arxiv.org/abs/2611.21596) | 2611.21596 |  | [zju3dv/SADL](https://github.com/zju3dv/SADL)<br>[jhairgallardo/minimal-sadl-lejepa](https://github.com/jhairgallardo/minimal-sadl-lejepa) (unofficial) |
+| [SADL: On the Demand-Supply Geometry of Representation Collapse](https://arxiv.org/abs/2611.21596) | 2611.21596 |  | [zju3dv/SADL](https://github.com/zju3dv/SADL)<br>[jhairgallardo/minimal-sadl-lejepa](https://github.com/jhairgallardo/minimal-sadl-lejepa) (unofficial)<br>[followhll520-dev/jepa-sadl-intact-opt](https://github.com/followhll520-dev/jepa-sadl-intact-opt) (unofficial) |
 | [Inertial Video World Models](https://arxiv.org/abs/2611.22314) | 2611.22314 |  |  |
 | [Learning Agent-Centric Vision-Language-Action World Models for Autonomous Driving](https://arxiv.org/abs/2611.22880) | 2611.22880 |  |  |
 | [SpikWM: Efficient End-to-End Spiking World Modeling for Visual Planning](https://arxiv.org/abs/2611.22981) | 2611.22981 |  | ShawnYE618/SpikWM (announced, not public yet) |
@@ -580,7 +581,7 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data](https://arxiv.org/abs/2611.41696) | 2611.41696 |  | [galilai-group/platonic-reasoning](https://github.com/galilai-group/platonic-reasoning) |
 | [From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making](https://arxiv.org/abs/2612.03548) | 2612.03548 |  |  |
 | [Spectral Bias in Linear Port-Hamiltonian System Identification](https://arxiv.org/abs/2612.03655) | 2612.03655 |  |  |
-| [Neural Energy Pumping-Damping: Underactuated Orbital Stabilisation With Approximate Matching](https://arxiv.org/abs/2612.03669) | 2612.03669 |  | ombrook/Neural-Energy-Pumping-Damping (announced, not public yet) |
+| [Neural Energy Pumping-Damping: Underactuated Orbital Stabilisation With Approximate Matching](https://arxiv.org/abs/2612.03669) | 2612.03669 |  | [ombrook/Neural-Energy-Pumping-Damping](https://github.com/ombrook/Neural-Energy-Pumping-Damping) |
 | [C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer](https://arxiv.org/abs/2612.03677) | 2612.03677 |  |  |
 | [Behavioral Hijacking of World Models](https://arxiv.org/abs/2612.04135) | 2612.04135 |  | [OnionGreen123/SPiCA-prerelease](https://github.com/OnionGreen123/SPiCA-prerelease) |
 | [Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit](https://arxiv.org/abs/2612.04593) | 2612.04593 |  |  |
@@ -698,7 +699,7 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction](https://arxiv.org/abs/2611.41536) | 2611.41536 |  |  |
 | [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643) | 2611.41643 |  | [HorizonRobotics/HoloMotion](https://github.com/HorizonRobotics/HoloMotion) |
 | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | 2611.41729 |  | [chenhongjin811/NavCWM-Code](https://github.com/chenhongjin811/NavCWM-Code) |
-| [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797) | 2611.41797 |  | [vlm-as-policy/RoMA](https://github.com/vlm-as-policy/RoMA) |
+| [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797) | 2611.41797 |  | [vlm-as-policy/RoMA](https://github.com/vlm-as-policy/RoMA)<br>[tzhazuma/agentic-sim2real-repro](https://github.com/tzhazuma/agentic-sim2real-repro) (unofficial) |
 | [World Turing Machine: Learning Read-Write Memory for 3D Worlds](https://arxiv.org/abs/2612.00140) | 2612.00140 |  |  |
 | [Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation](https://arxiv.org/abs/2612.01845) | 2612.01845 |  |  |
 | [CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models](https://arxiv.org/abs/2612.02452) | 2612.02452 |  |  |
@@ -711,7 +712,7 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance](https://arxiv.org/abs/2612.04926) | 2612.04926 |  |  |
 | [Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching](https://arxiv.org/abs/2612.05187) | 2612.05187 |  | [cuijianxun/MinSu-WAM](https://github.com/cuijianxun/MinSu-WAM) |
 | [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396) | 2612.05396 |  | [meituan-longcat/WBench](https://github.com/meituan-longcat/WBench) |
-| [Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors](https://arxiv.org/abs/2612.09618) | 2612.09618 |  |  |
+| [Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors](https://arxiv.org/abs/2612.09618) | 2612.09618 |  | [kowoonho/Worlds-at-Anchor](https://github.com/kowoonho/Worlds-at-Anchor) |
 | [Decoupling Spatial Memory in Navigation World Models](https://arxiv.org/abs/2612.09794) | 2612.09794 |  |  |
 | [From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model](https://arxiv.org/abs/2612.10326) | 2612.10326 |  | [AricLau07/ST-CWM-A-Spatiotemporal-Code-World-Mode](https://github.com/AricLau07/ST-CWM-A-Spatiotemporal-Code-World-Mode) |
 | [Placing the Bottleneck: Spatial Latent Scene Representations for World Models](https://arxiv.org/abs/2612.11483) | 2612.11483 |  |  |
@@ -729,8 +730,8 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation](https://arxiv.org/abs/2612.20098) | 2612.20098 | [IEEE Transactions on Geoscience and Remote Sensing 2026](https://doi.org/10.1109/tgrs.2026.3762890) |  |
 | [World Models as Non-Fading Diversity: Probabilistic 3D JEPA for Hybrid Digital-Analog Semantic Communication](https://arxiv.org/abs/2612.20446) | 2612.20446 |  |  |
 | [Fast World Models Without Losing Sight of Objects](https://arxiv.org/abs/2612.20875) | 2612.20875 |  |  |
-| [360°-JEPA: Latent Prediction Is All You Need](https://arxiv.org/abs/2612.22573) | 2612.22573 |  |  |
-| [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://arxiv.org/abs/2612.22951) | 2612.22951 |  |  |
+| [360°-JEPA: Latent Prediction Is All You Need](https://arxiv.org/abs/2612.22573) | 2612.22573 |  | [DeepCybo-PhysAI/360-JEPA](https://github.com/DeepCybo-PhysAI/360-JEPA) |
+| [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://arxiv.org/abs/2612.22951) | 2612.22951 |  | [TencentARC/JiT-World](https://github.com/TencentARC/JiT-World) |
 | [Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space](https://arxiv.org/abs/2612.23913) | 2612.23913 |  |  |
 | [SphereShift-JEPA: Difficulty-Guided Spherical Mask Shifting for Panoramic Representation Learning](https://arxiv.org/abs/2612.24306) | 2612.24306 |  |  |
 | [Film World Model: Films as Observations of Executable Worlds](https://arxiv.org/abs/2612.24488) | 2612.24488 |  |  |
@@ -739,6 +740,9 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [COMET: Compositional Memory for Temporally Consistent World Models](https://arxiv.org/abs/2612.28018) | 2612.28018 |  |  |
 | [Decoupled Latent Dynamics for Reconstruction-Free World Models](https://arxiv.org/abs/2612.28582) | 2612.28582 |  |  |
 | [LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models](https://arxiv.org/abs/2612.28941) | 2612.28941 |  | [EvoPhys-AI/LotusTea](https://github.com/EvoPhys-AI/LotusTea) |
+| [Embodied Services: A Critical Review of Commitments, Computation, and Verification in Physical Space](https://arxiv.org/abs/2612.30828) | 2612.30828 |  |  |
+| [Res-JEPA: Residual Prediction for Latent World Modeling](https://arxiv.org/abs/2612.30832) | 2612.30832 |  |  |
+| [Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges](https://arxiv.org/abs/2612.31362) | 2612.31362 |  |  |
 
 ## Related non-JEPA world models
 
