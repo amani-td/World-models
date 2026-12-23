@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 22 December 2026.
+Last updated: 23 December 2026.
 
 ## Surveys and position papers
 
@@ -209,9 +209,14 @@ The core joint-embedding predictive architectures and their training objectives 
 | [ALWM: Accessible Latent World Modeling for Video Event Prediction](https://arxiv.org/abs/2612.32982) | 2612.32982 |  | [wdqqdw/ALWM](https://github.com/wdqqdw/ALWM) |
 | [Diving in Pairs: Probing-Driven Injection for Difference Perception in MLLMs](https://arxiv.org/abs/2612.33419) | 2612.33419 |  | [zhengrongz/DAVEI](https://github.com/zhengrongz/DAVEI) |
 | [MedDriftWM: One-Step Medical World Models via Multi-Positive Drifting for Treatment Planning](https://arxiv.org/abs/2612.33778) | 2612.33778 |  |  |
+| [Do World Models Help Vision Language Models Anticipate Driving Risks](https://arxiv.org/abs/2612.34715) | 2612.34715 |  |  |
 | [Closer is not always better: evaluating latent predictions for video world models](https://arxiv.org/abs/2612.35131) | 2612.35131 |  |  |
 | [Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering](https://arxiv.org/abs/2612.35256) | 2612.35256 |  | [kauroy1994/anticipatory-simulation-qa](https://github.com/kauroy1994/anticipatory-simulation-qa) |
 | [One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training](https://arxiv.org/abs/2612.35491) | 2612.35491 |  |  |
+| [Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592) | 2612.35592 |  |  |
+| [Deconstructing Time-Series Foundation Model: From Architecture to Attribution](https://arxiv.org/abs/2612.35789) | 2612.35789 |  |  |
+| [Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models](https://arxiv.org/abs/2612.36131) | 2612.36131 |  |  |
+| [Mira-Action: Canonical Visual Action Maps for Robotic World Models](https://arxiv.org/abs/2612.36781) | 2612.36781 |  |  |
 
 ## Robotics and aerial applications
 
@@ -322,6 +327,10 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [Deep Bayesian Tracking of UAVs in Uplink User-Cooperative ISAC Systems](https://arxiv.org/abs/2612.32740) | 2612.32740 |  |  |
 | [Boosting Compositional Generalization in VLAs with World Understanding from JEPA](https://arxiv.org/abs/2612.33834) | 2612.33834 |  |  |
 | [Communication and Control Co-Design for Nonlinear Control-Non-Affine Wireless Systems with Limited Resources](https://arxiv.org/abs/2612.34456) | 2612.34456 |  |  |
+| [Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents](https://arxiv.org/abs/2612.35882) | 2612.35882 |  |  |
+| [EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition](https://arxiv.org/abs/2612.36877) | 2612.36877 |  |  |
+| [Roll-JEPA: Compressing the World Without Losing Control](https://arxiv.org/abs/2612.37438) | 2612.37438 |  | [teee000/Roll-JEPA](https://github.com/teee000/Roll-JEPA) |
+| [Wasserstein-Barycenter Parts for Robust Visual Retrieval](https://arxiv.org/abs/2612.37547) | 2612.37547 |  | [technoob05/WBPrior](https://github.com/technoob05/WBPrior) |
 
 ## Action-conditioned models and planning
 
@@ -505,6 +514,15 @@ Models that predict the effect of actions and are used for planning or policy le
 | [DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision](https://arxiv.org/abs/2612.35193) | 2612.35193 |  |  |
 | [Language-Reasoning JEPA: A Latent World Model for Planning over Language](https://arxiv.org/abs/2612.35332) | 2612.35332 |  |  |
 | [You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning](https://arxiv.org/abs/2612.35444) | 2612.35444 |  |  |
+| [Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models](https://arxiv.org/abs/2612.36025) | 2612.36025 |  | [yagol2020/DiffScenario](https://github.com/yagol2020/DiffScenario) |
+| [GP-JEPA: Learning Distributional World Models under Partial Observability with Gaussian Processes](https://arxiv.org/abs/2612.36031) | 2612.36031 |  |  |
+| [BTS-Flow:Modeling Multimodal Sequences as Heterogeneous Observations of Continuous Latent Dynamics](https://arxiv.org/abs/2612.36274) | 2612.36274 |  |  |
+| [HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models](https://arxiv.org/abs/2612.36753) | 2612.36753 |  |  |
+| [Certified Directional Re-Screening for Real-Time Planning With Learned World Models](https://arxiv.org/abs/2612.36767) | 2612.36767 |  |  |
+| [When World Models Stall: Execution-Conditioned Planning in Latent Space](https://arxiv.org/abs/2612.37206) | 2612.37206 |  | [Celveen/ECP-JEPA](https://github.com/Celveen/ECP-JEPA) |
+| [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](https://arxiv.org/abs/2612.37544) | 2612.37544 |  |  |
+| [RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping](https://arxiv.org/abs/2612.37619) | 2612.37619 |  |  |
+| [Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models](https://arxiv.org/abs/2612.37707) | 2612.37707 |  | [LynnReal-AI/ReentryMem](https://github.com/LynnReal-AI/ReentryMem) |
 
 ## Latent dynamics, physics structure and theory
 
@@ -641,6 +659,10 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [An autoregressive latent world model for forecasting three-dimensional CO2 storage states between monitoring surveys](https://arxiv.org/abs/2612.33459) | 2612.33459 |  |  |
 | [States Before Pixels: Large-scale Text-to-Video Generation in Representation Space](https://arxiv.org/abs/2612.35523) | 2612.35523 |  |  |
 | [Atlas: Persistent Spatial Memory for Map-Grounded World Generation](https://arxiv.org/abs/2612.35528) | 2612.35528 |  |  |
+| [Quiet Multi-Agent Systems via Predictive World Modeling and Selective Communications](https://arxiv.org/abs/2612.35942) | 2612.35942 |  |  |
+| [Behavior-Aligned Causal Transformer for Real-Time Neural Population Decoding](https://arxiv.org/abs/2612.36515) | 2612.36515 |  |  |
+| [JEPA Dots 2: Toward General Physical Intelligence](https://arxiv.org/abs/2612.36972) | 2612.36972 |  |  |
+| [PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting](https://arxiv.org/abs/2612.37399) | 2612.37399 |  |  |
 
 ## 3D, spatial and object-centric models
 
@@ -775,6 +797,9 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [WorldState: Scalable Implicit Memory for Interactive Video World Models](https://arxiv.org/abs/2612.34122) | 2612.34122 |  |  |
 | [Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation](https://arxiv.org/abs/2612.34622) | 2612.34622 |  |  |
 | [Angular Low-Frequency Modeling and Action Refinement for General Vision-and-Language Navigation](https://arxiv.org/abs/2612.34667) | 2612.34667 |  |  |
+| [Learning a Spatial Memory Codec for Video World Models](https://arxiv.org/abs/2612.36761) | 2612.36761 |  |  |
+| [World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction](https://arxiv.org/abs/2612.36783) | 2612.36783 |  |  |
+| [VoxWM: A Self-Evolving Voxel World Model](https://arxiv.org/abs/2612.37697) | 2612.37697 |  | [MengmaoR/VoxWM](https://github.com/MengmaoR/VoxWM) |
 
 ## Related non-JEPA world models
 
