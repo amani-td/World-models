@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 24 December 2026.
+Last updated: 25 December 2026.
 
 ## Surveys and position papers
 
@@ -220,6 +220,9 @@ The core joint-embedding predictive architectures and their training objectives 
 | [MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation](https://arxiv.org/abs/2612.38307) | 2612.38307 |  |  |
 | [ERP-JEPA: A Latent World Model for Planning in Enterprise Software](https://arxiv.org/abs/2612.38630) | 2612.38630 |  | RuntimeAgentlabs/ERP-JEPA (announced, not public yet) |
 | [SAIL-JEPA: Bounded Latent Cost Augmentation for Nonlinear Predictive Control of Autonomous Sailboats under Plant Mismatch](https://arxiv.org/abs/2612.39384) | 2612.39384 |  | [cdistante/sail-jepa](https://github.com/cdistante/sail-jepa) |
+| [H&E Meets IHC: A Registered Breast Cancer Dataset and Correspondence-Guided Multi-Stain Learning](https://arxiv.org/abs/2612.41145) | 2612.41145 |  |  |
+| [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](https://arxiv.org/abs/2612.41268) | 2612.41268 |  | [cango91/beyond-full-rank](https://github.com/cango91/beyond-full-rank) |
+| [Learning to Trade Efficiently with Financial World Models](https://arxiv.org/abs/2612.41421) | 2612.41421 |  |  |
 
 ## Robotics and aerial applications
 
@@ -339,6 +342,11 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation](https://arxiv.org/abs/2612.39328) | 2612.39328 |  |  |
 | [Interpretable Speaker Verification via a Structured Speaker World Model](https://arxiv.org/abs/2612.39660) | 2612.39660 |  |  |
 | [TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State](https://arxiv.org/abs/2612.39669) | 2612.39669 |  |  |
+| [Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence](https://arxiv.org/abs/2612.40468) | 2612.40468 |  |  |
+| [JASPER: Joint Action-State Prediction with Embedding Regularization](https://arxiv.org/abs/2612.40588) | 2612.40588 |  |  |
+| [GRAM: Geometric Relational Action Model for Robotic Manipulation](https://arxiv.org/abs/2612.40603) | 2612.40603 |  |  |
+| [LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning](https://arxiv.org/abs/2612.40732) | 2612.40732 |  | [danmo497/LS-JEPA](https://github.com/danmo497/LS-JEPA) |
+| [ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents](https://arxiv.org/abs/2612.41074) | 2612.41074 |  |  |
 
 ## Action-conditioned models and planning
 
@@ -540,6 +548,7 @@ Models that predict the effect of actions and are used for planning or policy le
 | [MV-JEPA: A World Model for Planning across Observation Conditions](https://arxiv.org/abs/2612.39254) | 2612.39254 |  | [Qingfeng-Liu/MV-JEPA](https://github.com/Qingfeng-Liu/MV-JEPA) |
 | [Neural ODE-Based Economic Model Predictive Control for Greenhouse Climate Optimization](https://arxiv.org/abs/2612.39285) | 2612.39285 |  |  |
 | [The Geometry of Action-Induced Change in World Models](https://arxiv.org/abs/2612.39633) | 2612.39633 |  | [yupuyao/l2wm](https://github.com/yupuyao/l2wm) |
+| [Everett: Exact and Efficient State Restoration for Autoregressive World Models](https://arxiv.org/abs/2612.40198) | 2612.40198 |  |  |
 
 ## Latent dynamics, physics structure and theory
 
@@ -680,6 +689,13 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [Behavior-Aligned Causal Transformer for Real-Time Neural Population Decoding](https://arxiv.org/abs/2612.36515) | 2612.36515 |  |  |
 | [JEPA Dots 2: Toward General Physical Intelligence](https://arxiv.org/abs/2612.36972) | 2612.36972 |  |  |
 | [PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting](https://arxiv.org/abs/2612.37399) | 2612.37399 |  |  |
+| [Geometric Memory Thresholds and Hidden Bias in Learning Equilibrium States](https://arxiv.org/abs/2612.40083) | 2612.40083 |  |  |
+| [MemAnchor: Memory-Anchored Denoising for Video World Models](https://arxiv.org/abs/2612.40151) | 2612.40151 |  |  |
+| [Do Embeddings Know the Physical States? A Benchmark for Representations of Environmental Ecosystems](https://arxiv.org/abs/2612.40380) | 2612.40380 |  |  |
+| [EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587) | 2612.40587 |  |  |
+| [ORIGIN-0: Embracing Action-Centric Physical AI Pretraining](https://arxiv.org/abs/2612.40796) | 2612.40796 |  | [your-org/your-repo](https://github.com/your-org/your-repo) |
+| [Applications of world models in autonomous driving](https://arxiv.org/abs/2612.40879) | 2612.40879 |  |  |
+| [Acquisition-Physics-Defined Joint-Embedding Multi-View Learning for 3D Computed Tomography](https://arxiv.org/abs/2612.41174) | 2612.41174 |  |  |
 
 ## 3D, spatial and object-centric models
 
@@ -823,6 +839,11 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan](https://arxiv.org/abs/2612.37969) | 2612.37969 |  |  |
 | [Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos](https://arxiv.org/abs/2612.39166) | 2612.39166 |  | Hefeng13/RE3D (announced, not public yet) |
 | [WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578) | 2612.39578 |  |  |
+| [UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking](https://arxiv.org/abs/2612.40159) | 2612.40159 |  |  |
+| [Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2612.40207) | 2612.40207 |  |  |
+| [PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects](https://arxiv.org/abs/2612.40383) | 2612.40383 |  |  |
+| [WorldPACE: Physically Aligned Post-Training for Reliable World Modeling](https://arxiv.org/abs/2612.40834) | 2612.40834 |  |  |
+| [Spatial World Model: Spatially Structured Latent Dynamics and Planning](https://arxiv.org/abs/2612.41156) | 2612.41156 |  | huang-chiyao/swm (announced, not public yet) |
 
 ## Related non-JEPA world models
 
