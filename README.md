@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 23 December 2026.
+Last updated: 24 December 2026.
 
 ## Surveys and position papers
 
@@ -217,6 +217,9 @@ The core joint-embedding predictive architectures and their training objectives 
 | [Deconstructing Time-Series Foundation Model: From Architecture to Attribution](https://arxiv.org/abs/2612.35789) | 2612.35789 |  |  |
 | [Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models](https://arxiv.org/abs/2612.36131) | 2612.36131 |  |  |
 | [Mira-Action: Canonical Visual Action Maps for Robotic World Models](https://arxiv.org/abs/2612.36781) | 2612.36781 |  |  |
+| [MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation](https://arxiv.org/abs/2612.38307) | 2612.38307 |  |  |
+| [ERP-JEPA: A Latent World Model for Planning in Enterprise Software](https://arxiv.org/abs/2612.38630) | 2612.38630 |  | RuntimeAgentlabs/ERP-JEPA (announced, not public yet) |
+| [SAIL-JEPA: Bounded Latent Cost Augmentation for Nonlinear Predictive Control of Autonomous Sailboats under Plant Mismatch](https://arxiv.org/abs/2612.39384) | 2612.39384 |  | [cdistante/sail-jepa](https://github.com/cdistante/sail-jepa) |
 
 ## Robotics and aerial applications
 
@@ -331,6 +334,11 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [EARMS: Exploring Unknown Radio Fields via 3DGS-Guided Active Data Acquisition](https://arxiv.org/abs/2612.36877) | 2612.36877 |  |  |
 | [Roll-JEPA: Compressing the World Without Losing Control](https://arxiv.org/abs/2612.37438) | 2612.37438 |  | [teee000/Roll-JEPA](https://github.com/teee000/Roll-JEPA) |
 | [Wasserstein-Barycenter Parts for Robust Visual Retrieval](https://arxiv.org/abs/2612.37547) | 2612.37547 |  | [technoob05/WBPrior](https://github.com/technoob05/WBPrior) |
+| [Anytime Spatio-Semantic 3D Grounding for Online Navigation](https://arxiv.org/abs/2612.38041) | 2612.38041 |  |  |
+| [UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps](https://arxiv.org/abs/2612.38404) | 2612.38404 |  |  |
+| [Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation](https://arxiv.org/abs/2612.39328) | 2612.39328 |  |  |
+| [Interpretable Speaker Verification via a Structured Speaker World Model](https://arxiv.org/abs/2612.39660) | 2612.39660 |  |  |
+| [TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State](https://arxiv.org/abs/2612.39669) | 2612.39669 |  |  |
 
 ## Action-conditioned models and planning
 
@@ -523,6 +531,15 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](https://arxiv.org/abs/2612.37544) | 2612.37544 |  |  |
 | [RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping](https://arxiv.org/abs/2612.37619) | 2612.37619 |  |  |
 | [Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models](https://arxiv.org/abs/2612.37707) | 2612.37707 |  | [LynnReal-AI/ReentryMem](https://github.com/LynnReal-AI/ReentryMem) |
+| [Spectral Latent World Models for Cadence-Flexible Planning](https://arxiv.org/abs/2612.37900) | 2612.37900 |  |  |
+| [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306) | 2612.38306 |  |  |
+| [Control Delayed, Not Denied: Low-Latency Video World Models with Speculative Camera Conditioning and Late-Arrival Correction](https://arxiv.org/abs/2612.38546) | 2612.38546 |  |  |
+| [SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow](https://arxiv.org/abs/2612.38982) | 2612.38982 |  | [Thrillcrazyer/SunyaWM](https://github.com/Thrillcrazyer/SunyaWM) |
+| [LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control](https://arxiv.org/abs/2612.39159) | 2612.39159 |  |  |
+| [DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](https://arxiv.org/abs/2612.39173) | 2612.39173 |  | [robbyant-research/DreamTamer](https://github.com/robbyant-research/DreamTamer) |
+| [MV-JEPA: A World Model for Planning across Observation Conditions](https://arxiv.org/abs/2612.39254) | 2612.39254 |  | [Qingfeng-Liu/MV-JEPA](https://github.com/Qingfeng-Liu/MV-JEPA) |
+| [Neural ODE-Based Economic Model Predictive Control for Greenhouse Climate Optimization](https://arxiv.org/abs/2612.39285) | 2612.39285 |  |  |
+| [The Geometry of Action-Induced Change in World Models](https://arxiv.org/abs/2612.39633) | 2612.39633 |  | [yupuyao/l2wm](https://github.com/yupuyao/l2wm) |
 
 ## Latent dynamics, physics structure and theory
 
@@ -800,6 +817,12 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [Learning a Spatial Memory Codec for Video World Models](https://arxiv.org/abs/2612.36761) | 2612.36761 |  |  |
 | [World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction](https://arxiv.org/abs/2612.36783) | 2612.36783 |  |  |
 | [VoxWM: A Self-Evolving Voxel World Model](https://arxiv.org/abs/2612.37697) | 2612.37697 |  | [MengmaoR/VoxWM](https://github.com/MengmaoR/VoxWM) |
+| [Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate](https://arxiv.org/abs/2612.37772) | 2612.37772 |  | [MathisImm/world-models-in-rl-agents](https://github.com/MathisImm/world-models-in-rl-agents) |
+| [PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model](https://arxiv.org/abs/2612.37847) | 2612.37847 |  |  |
+| [DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras](https://arxiv.org/abs/2612.37926) | 2612.37926 |  |  |
+| [Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan](https://arxiv.org/abs/2612.37969) | 2612.37969 |  |  |
+| [Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos](https://arxiv.org/abs/2612.39166) | 2612.39166 |  | Hefeng13/RE3D (announced, not public yet) |
+| [WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578) | 2612.39578 |  |  |
 
 ## Related non-JEPA world models
 
