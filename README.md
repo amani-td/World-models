@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 29 December 2026.
+Last updated: 30 December 2026.
 
 ## Surveys and position papers
 
@@ -225,6 +225,14 @@ The core joint-embedding predictive architectures and their training objectives 
 | [Learning to Trade Efficiently with Financial World Models](https://arxiv.org/abs/2612.41421) | 2612.41421 |  |  |
 | [DopplerJEPA: Doppler-Informed Joint-Embedding Predictive Architecture for mmWave-Based Human Pose Estimation](https://arxiv.org/abs/2612.43888) | 2612.43888 |  |  |
 | [TabJEPA: Learning Whom to Match for Synthetic Tabular Generation](https://arxiv.org/abs/2612.44082) | 2612.44082 |  | [samfallahian/tab-jepa](https://github.com/samfallahian/tab-jepa) |
+| [JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models](https://arxiv.org/abs/2612.45727) | 2612.45727 |  | [openhe-hub/jepa-le](https://github.com/openhe-hub/jepa-le) |
+| [vNeuro: Foundation for EEG Vision Models](https://arxiv.org/abs/2612.46051) | 2612.46051 |  |  |
+| [BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224) | 2612.46224 |  |  |
+| [Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models](https://arxiv.org/abs/2612.46309) | 2612.46309 |  |  |
+| [Cross-Patient Concept Views for Surgical Vision Encode](https://arxiv.org/abs/2612.46327) | 2612.46327 |  |  |
+| [More Information Can Worsen Alignment in Spectral JEPAs](https://arxiv.org/abs/2612.46358) | 2612.46358 |  |  |
+| [On JEPA Isotropy](https://arxiv.org/abs/2612.47036) | 2612.47036 |  | [thermau5/on-jepa-isotropy](https://github.com/thermau5/on-jepa-isotropy) |
+| [ATLAS: Per-Terminal Agentic Uplink Scheduling for LEO Direct-to-Satellite IoT](https://arxiv.org/abs/2612.47128) | 2612.47128 |  |  |
 
 ## Robotics and aerial applications
 
@@ -352,6 +360,8 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search](https://arxiv.org/abs/2612.42894) | 2612.42894 |  |  |
 | [Training Action-Chunked Policies for Variable Replanning Horizons](https://arxiv.org/abs/2612.43891) | 2612.43891 |  |  |
 | [JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports](https://arxiv.org/abs/2612.44194) | 2612.44194 |  |  |
+| [Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft](https://arxiv.org/abs/2612.46165) | 2612.46165 |  |  |
+| [Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention](https://arxiv.org/abs/2612.46967) | 2612.46967 |  |  |
 
 ## Action-conditioned models and planning
 
@@ -557,6 +567,7 @@ Models that predict the effect of actions and are used for planning or policy le
 | [DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling](https://arxiv.org/abs/2612.43260) | 2612.43260 |  |  |
 | [Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It](https://arxiv.org/abs/2612.44217) | 2612.44217 |  |  |
 | [ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving](https://arxiv.org/abs/2612.45081) | 2612.45081 |  | [OpenDriveLab/OpenScene](https://github.com/OpenDriveLab/OpenScene) |
+| [OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving](https://arxiv.org/abs/2612.46525) | 2612.46525 |  |  |
 
 ## Latent dynamics, physics structure and theory
 
@@ -707,6 +718,7 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [Does Representation Alignment Make Video Diffusion Models Understand Intuitive Physics Better?](https://arxiv.org/abs/2612.44044) | 2612.44044 |  | [detsubh/CS7170-Project](https://github.com/detsubh/CS7170-Project) |
 | [Learning Fermion-to-Qubit Mappings with Stochastic Invertible Circuits](https://arxiv.org/abs/2612.44958) | 2612.44958 |  |  |
 | [Learning to Drive from the Future, Planning Trajectories in One Forward Pass](https://arxiv.org/abs/2612.45006) | 2612.45006 |  |  |
+| [From Goal Competence to Predictive World Models in POMDPs](https://arxiv.org/abs/2612.45693) | 2612.45693 |  |  |
 
 ## 3D, spatial and object-centric models
 
@@ -857,6 +869,8 @@ Point-cloud, depth, LiDAR, 3D-scene, object-centric and graph-structured predict
 | [Spatial World Model: Spatially Structured Latent Dynamics and Planning](https://arxiv.org/abs/2612.41156) | 2612.41156 |  | huang-chiyao/swm (announced, not public yet) |
 | [VILM: Voxel-Indexed Latent Memory for Video World Models](https://arxiv.org/abs/2612.43557) | 2612.43557 |  |  |
 | [The Shipwrecked Sailor's Challenge: 15 Questions that Spatial Mapping Theories Should Support](https://arxiv.org/abs/2612.44923) | 2612.44923 |  |  |
+| [GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://arxiv.org/abs/2612.45408) | 2612.45408 |  | [OpenGWM/GWM-Elysium](https://github.com/OpenGWM/GWM-Elysium) |
+| [VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds](https://arxiv.org/abs/2612.46643) | 2612.46643 |  |  |
 
 ## Related non-JEPA world models
 
