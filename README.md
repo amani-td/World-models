@@ -22,7 +22,7 @@ Papers are grouped by topic. Within each group they are ordered by arXiv identif
 - **Published** gives the journal or conference version, with its DOI or proceedings link. An empty cell means no peer-reviewed version was found. "(accepted)" marks papers accepted at a venue whose proceedings had not appeared yet.
 - **Code** gives the authors' repository, taken from the paper itself, its Hugging Face page, or the authors' own GitHub project. "(announced, not public yet)" means the paper names a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; they have not been checked for correctness. An empty cell means no code was found.
 
-Last updated: 31 December 2026.
+Last updated: 2 January 2027.
 
 ## Surveys and position papers
 
@@ -236,6 +236,12 @@ The core joint-embedding predictive architectures and their training objectives 
 | [Learning the dynamics of clinical trajectories during hospitalization](https://arxiv.org/abs/2612.47620) | 2612.47620 |  |  |
 | [Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed](https://arxiv.org/abs/2612.48619) | 2612.48619 |  |  |
 | [HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics](https://arxiv.org/abs/2612.48890) | 2612.48890 |  | [Jai2500/hep-jepa2](https://github.com/Jai2500/hep-jepa2) |
+| [FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning](https://arxiv.org/abs/2612.49636) | 2612.49636 |  |  |
+| [One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models](https://arxiv.org/abs/2612.49893) | 2612.49893 |  |  |
+| [From Sparse Physical Labels to Dense Latent Distance Geometry: Calibrating JEPA with Internal Relation Sources](https://arxiv.org/abs/2612.50135) | 2612.50135 |  | alueas42-oss/jepa-relation-geometry (announced, not public yet) |
+| [OROS-3D: Adapting a Forest Foundation Model to Sparse Airborne LiDAR on Steep Terrain](https://arxiv.org/abs/2612.50326) | 2612.50326 |  |  |
+| [NYU-FrodoBots-27K: A Large-Scale Dataset and Benchmark for Critical Events in Sidewalk Navigation](https://arxiv.org/abs/2612.50803) | 2612.50803 |  |  |
+| [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](https://arxiv.org/abs/2612.51122) | 2612.51122 |  |  |
 
 ## Robotics and aerial applications
 
@@ -368,6 +374,7 @@ World models used on robots, drones, underwater vehicles and in driving, e.g. DI
 | [Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling](https://arxiv.org/abs/2612.48626) | 2612.48626 |  |  |
 | [Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control](https://arxiv.org/abs/2612.48647) | 2612.48647 |  |  |
 | [Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling](https://arxiv.org/abs/2612.48805) | 2612.48805 |  |  |
+| [PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies](https://arxiv.org/abs/2612.50734) | 2612.50734 |  | [wyh-autonomy/PolarFlow](https://github.com/wyh-autonomy/PolarFlow) |
 
 ## Action-conditioned models and planning
 
@@ -578,6 +585,9 @@ Models that predict the effect of actions and are used for planning or policy le
 | [Entity-Centric Exploration through Latent Dynamics for Visual Reinforcement Learning](https://arxiv.org/abs/2612.47771) | 2612.47771 |  |  |
 | [Test-Time Morphology Adaptation for Shared Model-Based Control](https://arxiv.org/abs/2612.48252) | 2612.48252 |  |  |
 | [Successor Targets for Representation Alignment in Decoder-Free World Models](https://arxiv.org/abs/2612.48464) | 2612.48464 |  |  |
+| [Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA](https://arxiv.org/abs/2612.49238) | 2612.49238 |  |  |
+| [OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control](https://arxiv.org/abs/2612.49308) | 2612.49308 |  | [primotion-ai/OpenLAM](https://github.com/primotion-ai/OpenLAM) |
+| [JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models](https://arxiv.org/abs/2612.50227) | 2612.50227 |  |  |
 
 ## Latent dynamics, physics structure and theory
 
@@ -730,6 +740,7 @@ Structured latent dynamics (Hamiltonian, symplectic, Koopman, bilinear, semigrou
 | [Learning to Drive from the Future, Planning Trajectories in One Forward Pass](https://arxiv.org/abs/2612.45006) | 2612.45006 |  |  |
 | [From Goal Competence to Predictive World Models in POMDPs](https://arxiv.org/abs/2612.45693) | 2612.45693 |  |  |
 | [S^2-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models](https://arxiv.org/abs/2612.48468) | 2612.48468 |  |  |
+| [Modeling Longitudinal Patient States with an EHR World Model](https://arxiv.org/abs/2612.51114) | 2612.51114 |  | [MAGIC-AI4Med/EHR-State](https://github.com/MAGIC-AI4Med/EHR-State) |
 
 ## 3D, spatial and object-centric models
 
